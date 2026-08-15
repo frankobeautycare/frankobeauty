@@ -1,0 +1,49 @@
+{
+  "name": "Franko Beauty",
+  "legalName": "Franko Beauty Care",
+  "tagline": "Premium Beauty Instruments Manufacturer Since 1971",
+  "founded": 1971,
+  "address": "4C-2C Small Industrial Estate, Sialkot 51310, Pakistan",
+  "phone": "+92 52 3550117",
+  "email": "info@frankobeauty.com",
+  "whatsapp": "+92 52 3550117",
+  "mapEmbed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13463.17647421672!2d74.4335371!3d32.4781981!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xc35b00a4d1973d02!2sBIGBRO%20Surgical!5e0!3m2!1sen!2s!4v1645533644216!5m2!1sen!2s",
+  "mission": "To deliver superior beauty and personal-care instruments with precision, innovation and affordability, ensuring exceptional quality at every stage of manufacturing while fostering a customer-focused and collaborative workplace.",
+  "vision": "To be a globally recognised leader in beauty instruments, setting new standards in quality and innovation for salons, distributors and private-label brands worldwide.",
+  "team": [
+    {
+      "name": "Malik Muhammad Islam",
+      "role": "Founder (Late)"
+    },
+    {
+      "name": "Malik Shehzad Islam",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Hamza Shehzad",
+      "role": "Director"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Established",
+      "value": "1971"
+    },
+    {
+      "label": "Products",
+      "value": "239+"
+    },
+    {
+      "label": "Export Reach",
+      "value": "Worldwide"
+    },
+    {
+      "label": "Manufacturing",
+      "value": "OEM / Private Label"
+    },
+    {
+      "label": "Facility",
+      "value": "Sialkot, Pakistan"
+    }
+  ]
+}

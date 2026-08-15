@@ -1,0 +1,4543 @@
+[
+  {
+    "id": "p-1",
+    "sku": "FB-301-201-01",
+    "name": "Professional Nail Cutter 5\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-01",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 5\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-2",
+    "sku": "FB-301-201-02",
+    "name": "Professional Nail Cutter 4\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-02",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 4\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-3",
+    "sku": "FB-301-201-03",
+    "name": "Professional Nail Cutter 3.5\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-03",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-4",
+    "sku": "FB-301-201-04",
+    "name": "Professional Nail Cutter 6\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-04",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 6\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-5",
+    "sku": "FB-301-201-05",
+    "name": "Professional Nail Cutter 5\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-05",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 5\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-6",
+    "sku": "FB-301-201-06",
+    "name": "Professional Nail Cutter 4.5\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-06",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 4.5\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-7",
+    "sku": "FB-301-201-07",
+    "name": "Professional Nail Cutter 4\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-07",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 4\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-8",
+    "sku": "FB-301-201-08",
+    "name": "Professional Nail Cutter 6\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-08",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 6\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-9",
+    "sku": "FB-301-201-09",
+    "name": "Professional Nail Cutter 5.5\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-09",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 5.5\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-10",
+    "sku": "FB-301-201-10",
+    "name": "Professional Nail Cutter 5\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-10",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 5\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-11",
+    "sku": "FB-301-201-11",
+    "name": "Professional Nail Cutter 4.5\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-11",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 4.5\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-12",
+    "sku": "FB-301-201-12",
+    "name": "Professional Nail Cutter 3.5\"",
+    "slug": "heavy-duty-toenail-cutters-fb-301-201-12",
+    "category": "heavy-duty-toenail-cutters",
+    "description": "Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use. This 3.5\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-13",
+    "sku": "FB-302-202-01",
+    "name": "Nail Nipper 6\"",
+    "slug": "nail-nippers-fb-302-202-01",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 6\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-14",
+    "sku": "FB-302-202-02",
+    "name": "Nail Nipper 5.5\"",
+    "slug": "nail-nippers-fb-302-202-02",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-15",
+    "sku": "FB-302-202-03",
+    "name": "Nail Nipper 4.5\"",
+    "slug": "nail-nippers-fb-302-202-03",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 4.5\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-16",
+    "sku": "FB-302-202-04",
+    "name": "Nail Nipper 4\"",
+    "slug": "nail-nippers-fb-302-202-04",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 4\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-17",
+    "sku": "FB-302-202-05",
+    "name": "Nail Nipper 3.5\"",
+    "slug": "nail-nippers-fb-302-202-05",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 3.5\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-18",
+    "sku": "FB-302-202-06",
+    "name": "Nail Nipper 5.5\"",
+    "slug": "nail-nippers-fb-302-202-06",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-19",
+    "sku": "FB-302-202-07",
+    "name": "Nail Nipper 5\"",
+    "slug": "nail-nippers-fb-302-202-07",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 5\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-20",
+    "sku": "FB-302-202-08",
+    "name": "Nail Nipper 4.5\"",
+    "slug": "nail-nippers-fb-302-202-08",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 4.5\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-21",
+    "sku": "FB-302-202-09",
+    "name": "Nail Nipper 3.5\"",
+    "slug": "nail-nippers-fb-302-202-09",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 3.5\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-22",
+    "sku": "FB-302-202-10",
+    "name": "Nail Nipper 6\"",
+    "slug": "nail-nippers-fb-302-202-10",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 6\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-23",
+    "sku": "FB-302-202-11",
+    "name": "Nail Nipper 5.5\"",
+    "slug": "nail-nippers-fb-302-202-11",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 5.5\" model is precision-ground from surgical grade stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-24",
+    "sku": "FB-302-202-12",
+    "name": "Nail Nipper 5\"",
+    "slug": "nail-nippers-fb-302-202-12",
+    "category": "nail-nippers",
+    "description": "Precision spring-action nippers for fast, clean, everyday nail trimming. This 5\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-25",
+    "sku": "FB-303-203-01",
+    "name": "Arrow Point Nail Cutter 4\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-01",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 4\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-26",
+    "sku": "FB-303-203-02",
+    "name": "Arrow Point Nail Cutter 3.5\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-02",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-27",
+    "sku": "FB-303-203-03",
+    "name": "Arrow Point Nail Cutter 6\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-03",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 6\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-28",
+    "sku": "FB-303-203-04",
+    "name": "Arrow Point Nail Cutter 5\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-04",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 5\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-29",
+    "sku": "FB-303-203-05",
+    "name": "Arrow Point Nail Cutter 4.5\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-05",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 4.5\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-30",
+    "sku": "FB-303-203-06",
+    "name": "Arrow Point Nail Cutter 4\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-06",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 4\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-31",
+    "sku": "FB-303-203-07",
+    "name": "Arrow Point Nail Cutter 6\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-07",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 6\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-32",
+    "sku": "FB-303-203-08",
+    "name": "Arrow Point Nail Cutter 5.5\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-08",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 5.5\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-33",
+    "sku": "FB-303-203-09",
+    "name": "Arrow Point Nail Cutter 5\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-09",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 5\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-34",
+    "sku": "FB-303-203-10",
+    "name": "Arrow Point Nail Cutter 4\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-10",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 4\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-35",
+    "sku": "FB-303-203-11",
+    "name": "Arrow Point Nail Cutter 3.5\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-11",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 3.5\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-36",
+    "sku": "FB-303-203-12",
+    "name": "Arrow Point Nail Cutter 6\"",
+    "slug": "arrow-point-nail-cutters-fb-303-203-12",
+    "category": "arrow-point-nail-cutters",
+    "description": "Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles. This 6\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-37",
+    "sku": "FB-304-204-01",
+    "name": "Cuticle Nipper 5.5\"",
+    "slug": "cuticle-nippers-fb-304-204-01",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-38",
+    "sku": "FB-304-204-02",
+    "name": "Cuticle Nipper 4.5\"",
+    "slug": "cuticle-nippers-fb-304-204-02",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 4.5\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-39",
+    "sku": "FB-304-204-03",
+    "name": "Cuticle Nipper 4\"",
+    "slug": "cuticle-nippers-fb-304-204-03",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 4\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-40",
+    "sku": "FB-304-204-04",
+    "name": "Cuticle Nipper 3.5\"",
+    "slug": "cuticle-nippers-fb-304-204-04",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 3.5\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-41",
+    "sku": "FB-304-204-05",
+    "name": "Cuticle Nipper 5.5\"",
+    "slug": "cuticle-nippers-fb-304-204-05",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-42",
+    "sku": "FB-304-204-06",
+    "name": "Cuticle Nipper 5\"",
+    "slug": "cuticle-nippers-fb-304-204-06",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 5\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-43",
+    "sku": "FB-304-204-07",
+    "name": "Cuticle Nipper 4.5\"",
+    "slug": "cuticle-nippers-fb-304-204-07",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 4.5\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-44",
+    "sku": "FB-304-204-08",
+    "name": "Cuticle Nipper 3.5\"",
+    "slug": "cuticle-nippers-fb-304-204-08",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 3.5\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-45",
+    "sku": "FB-304-204-09",
+    "name": "Cuticle Nipper 6\"",
+    "slug": "cuticle-nippers-fb-304-204-09",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 6\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-46",
+    "sku": "FB-304-204-10",
+    "name": "Cuticle Nipper 5.5\"",
+    "slug": "cuticle-nippers-fb-304-204-10",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 5.5\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-47",
+    "sku": "FB-304-204-11",
+    "name": "Cuticle Nipper 4.5\"",
+    "slug": "cuticle-nippers-fb-304-204-11",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 4.5\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-48",
+    "sku": "FB-304-204-12",
+    "name": "Cuticle Nipper 4\"",
+    "slug": "cuticle-nippers-fb-304-204-12",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 4\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-49",
+    "sku": "FB-304-204-13",
+    "name": "Cuticle Nipper 3.5\"",
+    "slug": "cuticle-nippers-fb-304-204-13",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 3.5\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-50",
+    "sku": "FB-304-204-14",
+    "name": "Cuticle Nipper 5.5\"",
+    "slug": "cuticle-nippers-fb-304-204-14",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 5.5\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-51",
+    "sku": "FB-304-204-15",
+    "name": "Cuticle Nipper 5\"",
+    "slug": "cuticle-nippers-fb-304-204-15",
+    "category": "cuticle-nippers",
+    "description": "Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work. This 5\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-52",
+    "sku": "FB-305-205-01",
+    "name": "Razor Edge Shears 4.5\"",
+    "slug": "razor-edge-shears-fb-305-205-01",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 4.5\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-53",
+    "sku": "FB-305-205-02",
+    "name": "Razor Edge Shears 4\"",
+    "slug": "razor-edge-shears-fb-305-205-02",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 4\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-54",
+    "sku": "FB-305-205-03",
+    "name": "Razor Edge Shears 6\"",
+    "slug": "razor-edge-shears-fb-305-205-03",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 6\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-55",
+    "sku": "FB-305-205-04",
+    "name": "Razor Edge Shears 5.5\"",
+    "slug": "razor-edge-shears-fb-305-205-04",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 5.5\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-56",
+    "sku": "FB-305-205-05",
+    "name": "Razor Edge Shears 5\"",
+    "slug": "razor-edge-shears-fb-305-205-05",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 5\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-57",
+    "sku": "FB-305-205-06",
+    "name": "Razor Edge Shears 4\"",
+    "slug": "razor-edge-shears-fb-305-205-06",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 4\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-58",
+    "sku": "FB-305-205-07",
+    "name": "Razor Edge Shears 3.5\"",
+    "slug": "razor-edge-shears-fb-305-205-07",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 3.5\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-59",
+    "sku": "FB-305-205-08",
+    "name": "Razor Edge Shears 6\"",
+    "slug": "razor-edge-shears-fb-305-205-08",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 6\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-60",
+    "sku": "FB-305-205-09",
+    "name": "Razor Edge Shears 5\"",
+    "slug": "razor-edge-shears-fb-305-205-09",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 5\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-61",
+    "sku": "FB-305-205-10",
+    "name": "Razor Edge Shears 4.5\"",
+    "slug": "razor-edge-shears-fb-305-205-10",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 4.5\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-62",
+    "sku": "FB-305-205-11",
+    "name": "Razor Edge Shears 4\"",
+    "slug": "razor-edge-shears-fb-305-205-11",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 4\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-63",
+    "sku": "FB-305-205-12",
+    "name": "Razor Edge Shears 6\"",
+    "slug": "razor-edge-shears-fb-305-205-12",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 6\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-64",
+    "sku": "FB-305-205-13",
+    "name": "Razor Edge Shears 5.5\"",
+    "slug": "razor-edge-shears-fb-305-205-13",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 5.5\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-65",
+    "sku": "FB-305-205-14",
+    "name": "Razor Edge Shears 5\"",
+    "slug": "razor-edge-shears-fb-305-205-14",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 5\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-66",
+    "sku": "FB-305-205-15",
+    "name": "Razor Edge Shears 4.5\"",
+    "slug": "razor-edge-shears-fb-305-205-15",
+    "category": "razor-edge-shears",
+    "description": "Barber and salon shears with a razor-honed cutting edge for precision hair cutting. This 4.5\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-67",
+    "sku": "FB-306-206-01",
+    "name": "Hair Thinning Shears 3.5\"",
+    "slug": "hair-thinning-shears-fb-306-206-01",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-68",
+    "sku": "FB-306-206-02",
+    "name": "Hair Thinning Shears 6\"",
+    "slug": "hair-thinning-shears-fb-306-206-02",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 6\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-69",
+    "sku": "FB-306-206-03",
+    "name": "Hair Thinning Shears 5.5\"",
+    "slug": "hair-thinning-shears-fb-306-206-03",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 5.5\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-70",
+    "sku": "FB-306-206-04",
+    "name": "Hair Thinning Shears 4.5\"",
+    "slug": "hair-thinning-shears-fb-306-206-04",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 4.5\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-71",
+    "sku": "FB-306-206-05",
+    "name": "Hair Thinning Shears 4\"",
+    "slug": "hair-thinning-shears-fb-306-206-05",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 4\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-72",
+    "sku": "FB-306-206-06",
+    "name": "Hair Thinning Shears 3.5\"",
+    "slug": "hair-thinning-shears-fb-306-206-06",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 3.5\" model is precision-ground from surgical grade stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-73",
+    "sku": "FB-306-206-07",
+    "name": "Hair Thinning Shears 5.5\"",
+    "slug": "hair-thinning-shears-fb-306-206-07",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 5.5\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-74",
+    "sku": "FB-306-206-08",
+    "name": "Hair Thinning Shears 5\"",
+    "slug": "hair-thinning-shears-fb-306-206-08",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 5\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-75",
+    "sku": "FB-306-206-09",
+    "name": "Hair Thinning Shears 4.5\"",
+    "slug": "hair-thinning-shears-fb-306-206-09",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 4.5\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-76",
+    "sku": "FB-306-206-10",
+    "name": "Hair Thinning Shears 3.5\"",
+    "slug": "hair-thinning-shears-fb-306-206-10",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 3.5\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-77",
+    "sku": "FB-306-206-11",
+    "name": "Hair Thinning Shears 6\"",
+    "slug": "hair-thinning-shears-fb-306-206-11",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 6\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-78",
+    "sku": "FB-306-206-12",
+    "name": "Hair Thinning Shears 5.5\"",
+    "slug": "hair-thinning-shears-fb-306-206-12",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 5.5\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-79",
+    "sku": "FB-306-206-13",
+    "name": "Hair Thinning Shears 5\"",
+    "slug": "hair-thinning-shears-fb-306-206-13",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 5\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-80",
+    "sku": "FB-306-206-14",
+    "name": "Hair Thinning Shears 4\"",
+    "slug": "hair-thinning-shears-fb-306-206-14",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 4\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-81",
+    "sku": "FB-306-206-15",
+    "name": "Hair Thinning Shears 3.5\"",
+    "slug": "hair-thinning-shears-fb-306-206-15",
+    "category": "hair-thinning-shears",
+    "description": "Texturizing shears with fine-tooth blades for controlled thinning and blending. This 3.5\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-82",
+    "sku": "FB-307-207-01",
+    "name": "Cuticle Scissors 6\"",
+    "slug": "cuticle-scissors-fb-307-207-01",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 6\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-83",
+    "sku": "FB-307-207-02",
+    "name": "Cuticle Scissors 5\"",
+    "slug": "cuticle-scissors-fb-307-207-02",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 5\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-84",
+    "sku": "FB-307-207-03",
+    "name": "Cuticle Scissors 4.5\"",
+    "slug": "cuticle-scissors-fb-307-207-03",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 4.5\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-85",
+    "sku": "FB-307-207-04",
+    "name": "Cuticle Scissors 4\"",
+    "slug": "cuticle-scissors-fb-307-207-04",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 4\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-86",
+    "sku": "FB-307-207-05",
+    "name": "Cuticle Scissors 6\"",
+    "slug": "cuticle-scissors-fb-307-207-05",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 6\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-87",
+    "sku": "FB-307-207-06",
+    "name": "Cuticle Scissors 5.5\"",
+    "slug": "cuticle-scissors-fb-307-207-06",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 5.5\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-88",
+    "sku": "FB-307-207-07",
+    "name": "Cuticle Scissors 5\"",
+    "slug": "cuticle-scissors-fb-307-207-07",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 5\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-89",
+    "sku": "FB-307-207-08",
+    "name": "Cuticle Scissors 4\"",
+    "slug": "cuticle-scissors-fb-307-207-08",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 4\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-90",
+    "sku": "FB-307-207-09",
+    "name": "Cuticle Scissors 3.5\"",
+    "slug": "cuticle-scissors-fb-307-207-09",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-91",
+    "sku": "FB-307-207-10",
+    "name": "Cuticle Scissors 6\"",
+    "slug": "cuticle-scissors-fb-307-207-10",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 6\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-92",
+    "sku": "FB-307-207-11",
+    "name": "Cuticle Scissors 5.5\"",
+    "slug": "cuticle-scissors-fb-307-207-11",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 5.5\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-93",
+    "sku": "FB-307-207-12",
+    "name": "Cuticle Scissors 4.5\"",
+    "slug": "cuticle-scissors-fb-307-207-12",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 4.5\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-94",
+    "sku": "FB-307-207-13",
+    "name": "Cuticle Scissors 4\"",
+    "slug": "cuticle-scissors-fb-307-207-13",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 4\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-95",
+    "sku": "FB-307-207-14",
+    "name": "Cuticle Scissors 3.5\"",
+    "slug": "cuticle-scissors-fb-307-207-14",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 3.5\" model is precision-ground from surgical grade stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-96",
+    "sku": "FB-307-207-15",
+    "name": "Cuticle Scissors 5.5\"",
+    "slug": "cuticle-scissors-fb-307-207-15",
+    "category": "cuticle-scissors",
+    "description": "Curved and straight-blade cuticle scissors finished to a fine point for detail trimming. This 5.5\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-97",
+    "sku": "FB-308-208-01",
+    "name": "Embroidery Scissors 5\"",
+    "slug": "embroidery-scissors-fb-308-208-01",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 5\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-98",
+    "sku": "FB-308-208-02",
+    "name": "Embroidery Scissors 4.5\"",
+    "slug": "embroidery-scissors-fb-308-208-02",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 4.5\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-99",
+    "sku": "FB-308-208-03",
+    "name": "Embroidery Scissors 3.5\"",
+    "slug": "embroidery-scissors-fb-308-208-03",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 3.5\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-100",
+    "sku": "FB-308-208-04",
+    "name": "Embroidery Scissors 6\"",
+    "slug": "embroidery-scissors-fb-308-208-04",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 6\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-101",
+    "sku": "FB-308-208-05",
+    "name": "Embroidery Scissors 5.5\"",
+    "slug": "embroidery-scissors-fb-308-208-05",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-102",
+    "sku": "FB-308-208-06",
+    "name": "Embroidery Scissors 4.5\"",
+    "slug": "embroidery-scissors-fb-308-208-06",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 4.5\" model is precision-ground from surgical grade stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-103",
+    "sku": "FB-308-208-07",
+    "name": "Embroidery Scissors 4\"",
+    "slug": "embroidery-scissors-fb-308-208-07",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 4\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-104",
+    "sku": "FB-308-208-08",
+    "name": "Embroidery Scissors 3.5\"",
+    "slug": "embroidery-scissors-fb-308-208-08",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 3.5\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-105",
+    "sku": "FB-308-208-09",
+    "name": "Embroidery Scissors 6\"",
+    "slug": "embroidery-scissors-fb-308-208-09",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 6\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-106",
+    "sku": "FB-308-208-10",
+    "name": "Embroidery Scissors 5\"",
+    "slug": "embroidery-scissors-fb-308-208-10",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 5\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-107",
+    "sku": "FB-308-208-11",
+    "name": "Embroidery Scissors 4.5\"",
+    "slug": "embroidery-scissors-fb-308-208-11",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 4.5\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-108",
+    "sku": "FB-308-208-12",
+    "name": "Embroidery Scissors 4\"",
+    "slug": "embroidery-scissors-fb-308-208-12",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 4\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-109",
+    "sku": "FB-308-208-13",
+    "name": "Embroidery Scissors 6\"",
+    "slug": "embroidery-scissors-fb-308-208-13",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 6\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-110",
+    "sku": "FB-308-208-14",
+    "name": "Embroidery Scissors 5.5\"",
+    "slug": "embroidery-scissors-fb-308-208-14",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 5.5\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-111",
+    "sku": "FB-308-208-15",
+    "name": "Embroidery Scissors 5\"",
+    "slug": "embroidery-scissors-fb-308-208-15",
+    "category": "embroidery-scissors",
+    "description": "Compact, sharply pointed scissors for embroidery, craft and fine detail cutting. This 5\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-112",
+    "sku": "FB-309-209-01",
+    "name": "Cuticle Pusher 4\"",
+    "slug": "cuticle-pushers-fb-309-209-01",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 4\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-113",
+    "sku": "FB-309-209-02",
+    "name": "Cuticle Pusher 3.5\"",
+    "slug": "cuticle-pushers-fb-309-209-02",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 3.5\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-114",
+    "sku": "FB-309-209-03",
+    "name": "Cuticle Pusher 6\"",
+    "slug": "cuticle-pushers-fb-309-209-03",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 6\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-115",
+    "sku": "FB-309-209-04",
+    "name": "Cuticle Pusher 5\"",
+    "slug": "cuticle-pushers-fb-309-209-04",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 5\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-116",
+    "sku": "FB-309-209-05",
+    "name": "Cuticle Pusher 4.5\"",
+    "slug": "cuticle-pushers-fb-309-209-05",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 4.5\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-117",
+    "sku": "FB-309-209-06",
+    "name": "Cuticle Pusher 4\"",
+    "slug": "cuticle-pushers-fb-309-209-06",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 4\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-118",
+    "sku": "FB-309-209-07",
+    "name": "Cuticle Pusher 3.5\"",
+    "slug": "cuticle-pushers-fb-309-209-07",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 3.5\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-119",
+    "sku": "FB-309-209-08",
+    "name": "Cuticle Pusher 5.5\"",
+    "slug": "cuticle-pushers-fb-309-209-08",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 5.5\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-120",
+    "sku": "FB-309-209-09",
+    "name": "Cuticle Pusher 5\"",
+    "slug": "cuticle-pushers-fb-309-209-09",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 5\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-121",
+    "sku": "FB-309-209-10",
+    "name": "Cuticle Pusher 4.5\"",
+    "slug": "cuticle-pushers-fb-309-209-10",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 4.5\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-122",
+    "sku": "FB-309-209-11",
+    "name": "Cuticle Pusher 3.5\"",
+    "slug": "cuticle-pushers-fb-309-209-11",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 3.5\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-123",
+    "sku": "FB-309-209-12",
+    "name": "Cuticle Pusher 6\"",
+    "slug": "cuticle-pushers-fb-309-209-12",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 6\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-124",
+    "sku": "FB-309-209-13",
+    "name": "Cuticle Pusher 5.5\"",
+    "slug": "cuticle-pushers-fb-309-209-13",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-125",
+    "sku": "FB-309-209-14",
+    "name": "Cuticle Pusher 4.5\"",
+    "slug": "cuticle-pushers-fb-309-209-14",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 4.5\" model is precision-ground from surgical grade stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-126",
+    "sku": "FB-309-209-15",
+    "name": "Cuticle Pusher 4\"",
+    "slug": "cuticle-pushers-fb-309-209-15",
+    "category": "cuticle-pushers",
+    "description": "Double-ended pushers and spoon-tip tools for gentle, effective cuticle care. This 4\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-127",
+    "sku": "FB-311-211-01",
+    "name": "Eyebrow Tweezers 3.5\"",
+    "slug": "eyebrow-tweezers-fb-311-211-01",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 3.5\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-128",
+    "sku": "FB-311-211-02",
+    "name": "Eyebrow Tweezers 5.5\"",
+    "slug": "eyebrow-tweezers-fb-311-211-02",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-129",
+    "sku": "FB-311-211-03",
+    "name": "Eyebrow Tweezers 5\"",
+    "slug": "eyebrow-tweezers-fb-311-211-03",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 5\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-130",
+    "sku": "FB-311-211-04",
+    "name": "Eyebrow Tweezers 4.5\"",
+    "slug": "eyebrow-tweezers-fb-311-211-04",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 4.5\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-131",
+    "sku": "FB-311-211-05",
+    "name": "Eyebrow Tweezers 3.5\"",
+    "slug": "eyebrow-tweezers-fb-311-211-05",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-132",
+    "sku": "FB-311-211-06",
+    "name": "Eyebrow Tweezers 6\"",
+    "slug": "eyebrow-tweezers-fb-311-211-06",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 6\" model is precision-ground from surgical grade stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-133",
+    "sku": "FB-311-211-07",
+    "name": "Eyebrow Tweezers 5.5\"",
+    "slug": "eyebrow-tweezers-fb-311-211-07",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 5.5\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-134",
+    "sku": "FB-311-211-08",
+    "name": "Eyebrow Tweezers 5\"",
+    "slug": "eyebrow-tweezers-fb-311-211-08",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 5\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-135",
+    "sku": "FB-311-211-09",
+    "name": "Eyebrow Tweezers 4\"",
+    "slug": "eyebrow-tweezers-fb-311-211-09",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 4\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-136",
+    "sku": "FB-311-211-10",
+    "name": "Eyebrow Tweezers 3.5\"",
+    "slug": "eyebrow-tweezers-fb-311-211-10",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 3.5\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-137",
+    "sku": "FB-311-211-11",
+    "name": "Eyebrow Tweezers 6\"",
+    "slug": "eyebrow-tweezers-fb-311-211-11",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 6\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-138",
+    "sku": "FB-311-211-12",
+    "name": "Eyebrow Tweezers 5\"",
+    "slug": "eyebrow-tweezers-fb-311-211-12",
+    "category": "eyebrow-tweezers",
+    "description": "Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal. This 5\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-139",
+    "sku": "FB-312-212-01",
+    "name": "Plastic Handle Scissors 4.5\"",
+    "slug": "plastic-handle-scissors-fb-312-212-01",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 4.5\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-140",
+    "sku": "FB-312-212-02",
+    "name": "Plastic Handle Scissors 4\"",
+    "slug": "plastic-handle-scissors-fb-312-212-02",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 4\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-141",
+    "sku": "FB-312-212-03",
+    "name": "Plastic Handle Scissors 6\"",
+    "slug": "plastic-handle-scissors-fb-312-212-03",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 6\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-142",
+    "sku": "FB-312-212-04",
+    "name": "Plastic Handle Scissors 5.5\"",
+    "slug": "plastic-handle-scissors-fb-312-212-04",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 5.5\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-143",
+    "sku": "FB-312-212-05",
+    "name": "Plastic Handle Scissors 5\"",
+    "slug": "plastic-handle-scissors-fb-312-212-05",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 5\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-144",
+    "sku": "FB-312-212-06",
+    "name": "Plastic Handle Scissors 4\"",
+    "slug": "plastic-handle-scissors-fb-312-212-06",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 4\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-145",
+    "sku": "FB-312-212-07",
+    "name": "Plastic Handle Scissors 3.5\"",
+    "slug": "plastic-handle-scissors-fb-312-212-07",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 3.5\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-146",
+    "sku": "FB-312-212-08",
+    "name": "Plastic Handle Scissors 6\"",
+    "slug": "plastic-handle-scissors-fb-312-212-08",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 6\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-147",
+    "sku": "FB-312-212-09",
+    "name": "Plastic Handle Scissors 5.5\"",
+    "slug": "plastic-handle-scissors-fb-312-212-09",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 5.5\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-148",
+    "sku": "FB-312-212-10",
+    "name": "Plastic Handle Scissors 4.5\"",
+    "slug": "plastic-handle-scissors-fb-312-212-10",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 4.5\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-149",
+    "sku": "FB-312-212-11",
+    "name": "Plastic Handle Scissors 4\"",
+    "slug": "plastic-handle-scissors-fb-312-212-11",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 4\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-150",
+    "sku": "FB-312-212-12",
+    "name": "Plastic Handle Scissors 3.5\"",
+    "slug": "plastic-handle-scissors-fb-312-212-12",
+    "category": "plastic-handle-scissors",
+    "description": "Ergonomic plastic-handled scissors combining stainless blades with comfortable grip. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-151",
+    "sku": "FB-210-230-01",
+    "name": "Nail & Foot File 5.5\"",
+    "slug": "nail-foot-files-fb-210-230-01",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 5.5\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-152",
+    "sku": "FB-210-230-02",
+    "name": "Nail & Foot File 5\"",
+    "slug": "nail-foot-files-fb-210-230-02",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 5\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-153",
+    "sku": "FB-210-230-03",
+    "name": "Nail & Foot File 4.5\"",
+    "slug": "nail-foot-files-fb-210-230-03",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 4.5\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-154",
+    "sku": "FB-210-230-04",
+    "name": "Nail & Foot File 3.5\"",
+    "slug": "nail-foot-files-fb-210-230-04",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-155",
+    "sku": "FB-210-230-05",
+    "name": "Nail & Foot File 6\"",
+    "slug": "nail-foot-files-fb-210-230-05",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 6\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-156",
+    "sku": "FB-210-230-06",
+    "name": "Nail & Foot File 5.5\"",
+    "slug": "nail-foot-files-fb-210-230-06",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 5.5\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-157",
+    "sku": "FB-210-230-07",
+    "name": "Nail & Foot File 4.5\"",
+    "slug": "nail-foot-files-fb-210-230-07",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 4.5\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-158",
+    "sku": "FB-210-230-08",
+    "name": "Nail & Foot File 4\"",
+    "slug": "nail-foot-files-fb-210-230-08",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 4\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-159",
+    "sku": "FB-210-230-09",
+    "name": "Nail & Foot File 3.5\"",
+    "slug": "nail-foot-files-fb-210-230-09",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 3.5\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-160",
+    "sku": "FB-210-230-10",
+    "name": "Nail & Foot File 6\"",
+    "slug": "nail-foot-files-fb-210-230-10",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 6\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-161",
+    "sku": "FB-210-230-11",
+    "name": "Nail & Foot File 5\"",
+    "slug": "nail-foot-files-fb-210-230-11",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 5\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-162",
+    "sku": "FB-210-230-12",
+    "name": "Nail & Foot File 4.5\"",
+    "slug": "nail-foot-files-fb-210-230-12",
+    "category": "nail-foot-files",
+    "description": "Metal and ceramic files in multiple grits for nail shaping and foot care. This 4.5\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-163",
+    "sku": "FB-313-213-01",
+    "name": "Callus Remover 4\"",
+    "slug": "callus-removers-fb-313-213-01",
+    "category": "callus-removers",
+    "description": "Blade and rasp-style callus removers for professional pedicure treatments. This 4\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-164",
+    "sku": "FB-313-213-02",
+    "name": "Callus Remover 6\"",
+    "slug": "callus-removers-fb-313-213-02",
+    "category": "callus-removers",
+    "description": "Blade and rasp-style callus removers for professional pedicure treatments. This 6\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-165",
+    "sku": "FB-313-213-03",
+    "name": "Callus Remover 5.5\"",
+    "slug": "callus-removers-fb-313-213-03",
+    "category": "callus-removers",
+    "description": "Blade and rasp-style callus removers for professional pedicure treatments. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-166",
+    "sku": "FB-313-213-04",
+    "name": "Callus Remover 5\"",
+    "slug": "callus-removers-fb-313-213-04",
+    "category": "callus-removers",
+    "description": "Blade and rasp-style callus removers for professional pedicure treatments. This 5\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-167",
+    "sku": "FB-313-213-05",
+    "name": "Callus Remover 4\"",
+    "slug": "callus-removers-fb-313-213-05",
+    "category": "callus-removers",
+    "description": "Blade and rasp-style callus removers for professional pedicure treatments. This 4\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-168",
+    "sku": "FB-313-213-06",
+    "name": "Callus Remover 3.5\"",
+    "slug": "callus-removers-fb-313-213-06",
+    "category": "callus-removers",
+    "description": "Blade and rasp-style callus removers for professional pedicure treatments. This 3.5\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-169",
+    "sku": "FB-313-213-07",
+    "name": "Callus Remover 6\"",
+    "slug": "callus-removers-fb-313-213-07",
+    "category": "callus-removers",
+    "description": "Blade and rasp-style callus removers for professional pedicure treatments. This 6\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-170",
+    "sku": "FB-313-213-08",
+    "name": "Callus Remover 5\"",
+    "slug": "callus-removers-fb-313-213-08",
+    "category": "callus-removers",
+    "description": "Blade and rasp-style callus removers for professional pedicure treatments. This 5\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-171",
+    "sku": "FB-313-213-09",
+    "name": "Callus Remover 4.5\"",
+    "slug": "callus-removers-fb-313-213-09",
+    "category": "callus-removers",
+    "description": "Blade and rasp-style callus removers for professional pedicure treatments. This 4.5\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-172",
+    "sku": "FB-314-214-01",
+    "name": "Acrylic Tip Cutter 4\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-01",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 4\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-173",
+    "sku": "FB-314-214-02",
+    "name": "Acrylic Tip Cutter 3.5\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-02",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-174",
+    "sku": "FB-314-214-03",
+    "name": "Acrylic Tip Cutter 5.5\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-03",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 5.5\" model is precision-ground from surgical grade stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-175",
+    "sku": "FB-314-214-04",
+    "name": "Acrylic Tip Cutter 5\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-04",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 5\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-176",
+    "sku": "FB-314-214-05",
+    "name": "Acrylic Tip Cutter 4.5\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-05",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 4.5\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-177",
+    "sku": "FB-314-214-06",
+    "name": "Acrylic Tip Cutter 3.5\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-06",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-178",
+    "sku": "FB-314-214-07",
+    "name": "Acrylic Tip Cutter 6\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-07",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 6\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-179",
+    "sku": "FB-314-214-08",
+    "name": "Acrylic Tip Cutter 5.5\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-08",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 5.5\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-180",
+    "sku": "FB-314-214-09",
+    "name": "Acrylic Tip Cutter 4.5\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-09",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 4.5\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-181",
+    "sku": "FB-314-214-10",
+    "name": "Acrylic Tip Cutter 4\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-10",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 4\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-182",
+    "sku": "FB-314-214-11",
+    "name": "Acrylic Tip Cutter 3.5\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-11",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 3.5\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-183",
+    "sku": "FB-314-214-12",
+    "name": "Acrylic Tip Cutter 5.5\"",
+    "slug": "acrylic-tip-cutters-fb-314-214-12",
+    "category": "acrylic-tip-cutters",
+    "description": "Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming. This 5.5\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-184",
+    "sku": "FB-315-215-01",
+    "name": "Tailor Scissors 5\"",
+    "slug": "tailor-scissors-fb-315-215-01",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 5\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-185",
+    "sku": "FB-315-215-02",
+    "name": "Tailor Scissors 4.5\"",
+    "slug": "tailor-scissors-fb-315-215-02",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 4.5\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-186",
+    "sku": "FB-315-215-03",
+    "name": "Tailor Scissors 4\"",
+    "slug": "tailor-scissors-fb-315-215-03",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 4\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-187",
+    "sku": "FB-315-215-04",
+    "name": "Tailor Scissors 6\"",
+    "slug": "tailor-scissors-fb-315-215-04",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 6\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-188",
+    "sku": "FB-315-215-05",
+    "name": "Tailor Scissors 5.5\"",
+    "slug": "tailor-scissors-fb-315-215-05",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-189",
+    "sku": "FB-315-215-06",
+    "name": "Tailor Scissors 5\"",
+    "slug": "tailor-scissors-fb-315-215-06",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 5\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-190",
+    "sku": "FB-315-215-07",
+    "name": "Tailor Scissors 4\"",
+    "slug": "tailor-scissors-fb-315-215-07",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 4\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-191",
+    "sku": "FB-315-215-08",
+    "name": "Tailor Scissors 3.5\"",
+    "slug": "tailor-scissors-fb-315-215-08",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 3.5\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-192",
+    "sku": "FB-315-215-09",
+    "name": "Tailor Scissors 6\"",
+    "slug": "tailor-scissors-fb-315-215-09",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 6\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-193",
+    "sku": "FB-315-215-10",
+    "name": "Tailor Scissors 5\"",
+    "slug": "tailor-scissors-fb-315-215-10",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 5\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-194",
+    "sku": "FB-315-215-11",
+    "name": "Tailor Scissors 4.5\"",
+    "slug": "tailor-scissors-fb-315-215-11",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 4.5\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-195",
+    "sku": "FB-315-215-12",
+    "name": "Tailor Scissors 4\"",
+    "slug": "tailor-scissors-fb-315-215-12",
+    "category": "tailor-scissors",
+    "description": "Long-blade tailoring shears for fabric and heavy-duty cutting tasks. This 4\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-196",
+    "sku": "FB-316-216-01",
+    "name": "Manual Razor 6\"",
+    "slug": "manual-razors-fb-316-216-01",
+    "category": "manual-razors",
+    "description": "Traditional shavette-style razors with replaceable blades for barbering. This 6\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-197",
+    "sku": "FB-316-216-02",
+    "name": "Manual Razor 5.5\"",
+    "slug": "manual-razors-fb-316-216-02",
+    "category": "manual-razors",
+    "description": "Traditional shavette-style razors with replaceable blades for barbering. This 5.5\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-198",
+    "sku": "FB-316-216-03",
+    "name": "Manual Razor 5\"",
+    "slug": "manual-razors-fb-316-216-03",
+    "category": "manual-razors",
+    "description": "Traditional shavette-style razors with replaceable blades for barbering. This 5\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-199",
+    "sku": "FB-316-216-04",
+    "name": "Manual Razor 4.5\"",
+    "slug": "manual-razors-fb-316-216-04",
+    "category": "manual-razors",
+    "description": "Traditional shavette-style razors with replaceable blades for barbering. This 4.5\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-200",
+    "sku": "FB-316-216-05",
+    "name": "Manual Razor 3.5\"",
+    "slug": "manual-razors-fb-316-216-05",
+    "category": "manual-razors",
+    "description": "Traditional shavette-style razors with replaceable blades for barbering. This 3.5\" model is precision-ground from surgical grade stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-201",
+    "sku": "FB-316-216-06",
+    "name": "Manual Razor 6\"",
+    "slug": "manual-razors-fb-316-216-06",
+    "category": "manual-razors",
+    "description": "Traditional shavette-style razors with replaceable blades for barbering. This 6\" model is precision-ground from forged stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-202",
+    "sku": "FB-316-216-07",
+    "name": "Manual Razor 5.5\"",
+    "slug": "manual-razors-fb-316-216-07",
+    "category": "manual-razors",
+    "description": "Traditional shavette-style razors with replaceable blades for barbering. This 5.5\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-203",
+    "sku": "FB-316-216-08",
+    "name": "Manual Razor 4.5\"",
+    "slug": "manual-razors-fb-316-216-08",
+    "category": "manual-razors",
+    "description": "Traditional shavette-style razors with replaceable blades for barbering. This 4.5\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-204",
+    "sku": "FB-316-216-09",
+    "name": "Manual Razor 4\"",
+    "slug": "manual-razors-fb-316-216-09",
+    "category": "manual-razors",
+    "description": "Traditional shavette-style razors with replaceable blades for barbering. This 4\" model is precision-ground from surgical grade stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-205",
+    "sku": "FB-316-216-10",
+    "name": "Manual Razor 3.5\"",
+    "slug": "manual-razors-fb-316-216-10",
+    "category": "manual-razors",
+    "description": "Traditional shavette-style razors with replaceable blades for barbering. This 3.5\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-206",
+    "sku": "FB-317-217-01",
+    "name": "Utility Tool 5.5\"",
+    "slug": "utility-fb-317-217-01",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 5.5\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-207",
+    "sku": "FB-317-217-02",
+    "name": "Utility Tool 5\"",
+    "slug": "utility-fb-317-217-02",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 5\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-208",
+    "sku": "FB-317-217-03",
+    "name": "Utility Tool 4.5\"",
+    "slug": "utility-fb-317-217-03",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 4.5\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-209",
+    "sku": "FB-317-217-04",
+    "name": "Utility Tool 3.5\"",
+    "slug": "utility-fb-317-217-04",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 3.5\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-210",
+    "sku": "FB-317-217-05",
+    "name": "Utility Tool 6\"",
+    "slug": "utility-fb-317-217-05",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 6\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-211",
+    "sku": "FB-317-217-06",
+    "name": "Utility Tool 5.5\"",
+    "slug": "utility-fb-317-217-06",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-212",
+    "sku": "FB-317-217-07",
+    "name": "Utility Tool 4.5\"",
+    "slug": "utility-fb-317-217-07",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 4.5\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-213",
+    "sku": "FB-317-217-08",
+    "name": "Utility Tool 4\"",
+    "slug": "utility-fb-317-217-08",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 4\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-214",
+    "sku": "FB-317-217-09",
+    "name": "Utility Tool 3.5\"",
+    "slug": "utility-fb-317-217-09",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-215",
+    "sku": "FB-317-217-10",
+    "name": "Utility Tool 6\"",
+    "slug": "utility-fb-317-217-10",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 6\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-216",
+    "sku": "FB-317-217-11",
+    "name": "Utility Tool 5\"",
+    "slug": "utility-fb-317-217-11",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 5\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-217",
+    "sku": "FB-317-217-12",
+    "name": "Utility Tool 4.5\"",
+    "slug": "utility-fb-317-217-12",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 4.5\" model is precision-ground from japanese stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-218",
+    "sku": "FB-317-217-13",
+    "name": "Utility Tool 4\"",
+    "slug": "utility-fb-317-217-13",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 4\" model is precision-ground from high-carbon stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-219",
+    "sku": "FB-317-217-14",
+    "name": "Utility Tool 6\"",
+    "slug": "utility-fb-317-217-14",
+    "category": "utility",
+    "description": "General-purpose beauty and grooming utility tools for salon and travel kits. This 6\" model is precision-ground from surgical grade stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-220",
+    "sku": "FB-318-218-01",
+    "name": "Beauty Kit 5.5\"",
+    "slug": "beauty-kits-fb-318-218-01",
+    "category": "beauty-kits",
+    "description": "Curated multi-piece manicure and grooming sets in branded cases, ready for private label. This 5.5\" model is precision-ground from forged stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-221",
+    "sku": "FB-318-218-02",
+    "name": "Beauty Kit 5\"",
+    "slug": "beauty-kits-fb-318-218-02",
+    "category": "beauty-kits",
+    "description": "Curated multi-piece manicure and grooming sets in branded cases, ready for private label. This 5\" model is precision-ground from japanese stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-222",
+    "sku": "FB-318-218-03",
+    "name": "Beauty Kit 4\"",
+    "slug": "beauty-kits-fb-318-218-03",
+    "category": "beauty-kits",
+    "description": "Curated multi-piece manicure and grooming sets in branded cases, ready for private label. This 4\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-223",
+    "sku": "FB-318-218-04",
+    "name": "Beauty Kit 3.5\"",
+    "slug": "beauty-kits-fb-318-218-04",
+    "category": "beauty-kits",
+    "description": "Curated multi-piece manicure and grooming sets in branded cases, ready for private label. This 3.5\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-224",
+    "sku": "FB-318-218-05",
+    "name": "Beauty Kit 6\"",
+    "slug": "beauty-kits-fb-318-218-05",
+    "category": "beauty-kits",
+    "description": "Curated multi-piece manicure and grooming sets in branded cases, ready for private label. This 6\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-225",
+    "sku": "FB-318-218-06",
+    "name": "Beauty Kit 5\"",
+    "slug": "beauty-kits-fb-318-218-06",
+    "category": "beauty-kits",
+    "description": "Curated multi-piece manicure and grooming sets in branded cases, ready for private label. This 5\" model is precision-ground from japanese stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-226",
+    "sku": "FB-318-218-07",
+    "name": "Beauty Kit 4.5\"",
+    "slug": "beauty-kits-fb-318-218-07",
+    "category": "beauty-kits",
+    "description": "Curated multi-piece manicure and grooming sets in branded cases, ready for private label. This 4.5\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-227",
+    "sku": "FB-318-218-08",
+    "name": "Beauty Kit 4\"",
+    "slug": "beauty-kits-fb-318-218-08",
+    "category": "beauty-kits",
+    "description": "Curated multi-piece manicure and grooming sets in branded cases, ready for private label. This 4\" model is precision-ground from surgical grade stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-228",
+    "sku": "FB-318-218-09",
+    "name": "Beauty Kit 3.5\"",
+    "slug": "beauty-kits-fb-318-218-09",
+    "category": "beauty-kits",
+    "description": "Curated multi-piece manicure and grooming sets in branded cases, ready for private label. This 3.5\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-229",
+    "sku": "FB-318-218-10",
+    "name": "Beauty Kit 5.5\"",
+    "slug": "beauty-kits-fb-318-218-10",
+    "category": "beauty-kits",
+    "description": "Curated multi-piece manicure and grooming sets in branded cases, ready for private label. This 5.5\" model is precision-ground from high-carbon stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-230",
+    "sku": "FB-319-219-01",
+    "name": "Remover & Cleaner 5\"",
+    "slug": "remover-cleaners-fb-319-219-01",
+    "category": "remover-cleaners",
+    "description": "Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free. This 5\" model is precision-ground from surgical grade stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-231",
+    "sku": "FB-319-219-02",
+    "name": "Remover & Cleaner 4.5\"",
+    "slug": "remover-cleaners-fb-319-219-02",
+    "category": "remover-cleaners",
+    "description": "Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free. This 4.5\" model is precision-ground from forged stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": true,
+    "status": "published"
+  },
+  {
+    "id": "p-232",
+    "sku": "FB-319-219-03",
+    "name": "Remover & Cleaner 3.5\"",
+    "slug": "remover-cleaners-fb-319-219-03",
+    "category": "remover-cleaners",
+    "description": "Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free. This 3.5\" model is precision-ground from japanese stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-233",
+    "sku": "FB-319-219-04",
+    "name": "Remover & Cleaner 6\"",
+    "slug": "remover-cleaners-fb-319-219-04",
+    "category": "remover-cleaners",
+    "description": "Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free. This 6\" model is precision-ground from high-carbon stainless steel and finished with a mirror polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Mirror Polish",
+      "Length": "6\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-234",
+    "sku": "FB-319-219-05",
+    "name": "Remover & Cleaner 5.5\"",
+    "slug": "remover-cleaners-fb-319-219-05",
+    "category": "remover-cleaners",
+    "description": "Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free. This 5.5\" model is precision-ground from surgical grade stainless steel and finished with a gold-accent polish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Gold-Accent Polish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-235",
+    "sku": "FB-319-219-06",
+    "name": "Remover & Cleaner 4.5\"",
+    "slug": "remover-cleaners-fb-319-219-06",
+    "category": "remover-cleaners",
+    "description": "Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free. This 4.5\" model is precision-ground from forged stainless steel and finished with a satin finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Satin Finish",
+      "Length": "4.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Blister Card",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-236",
+    "sku": "FB-319-219-07",
+    "name": "Remover & Cleaner 4\"",
+    "slug": "remover-cleaners-fb-319-219-07",
+    "category": "remover-cleaners",
+    "description": "Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free. This 4\" model is precision-ground from japanese stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Japanese Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "4\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Roll-Up Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-237",
+    "sku": "FB-319-219-08",
+    "name": "Remover & Cleaner 3.5\"",
+    "slug": "remover-cleaners-fb-319-219-08",
+    "category": "remover-cleaners",
+    "description": "Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free. This 3.5\" model is precision-ground from high-carbon stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "High-Carbon Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "3.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Kraft Gift Box",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-238",
+    "sku": "FB-319-219-09",
+    "name": "Remover & Cleaner 5.5\"",
+    "slug": "remover-cleaners-fb-319-219-09",
+    "category": "remover-cleaners",
+    "description": "Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free. This 5.5\" model is precision-ground from surgical grade stainless steel and finished with a titanium-coated finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Surgical Grade Stainless Steel",
+      "Finish": "Titanium-Coated Finish",
+      "Length": "5.5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Poly Bag",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  },
+  {
+    "id": "p-239",
+    "sku": "FB-319-219-10",
+    "name": "Remover & Cleaner 5\"",
+    "slug": "remover-cleaners-fb-319-219-10",
+    "category": "remover-cleaners",
+    "description": "Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free. This 5\" model is precision-ground from forged stainless steel and finished with a matte black finish, suitable for professional salon, podiatry and private-label programmes.",
+    "specifications": {
+      "Material": "Forged Stainless Steel",
+      "Finish": "Matte Black Finish",
+      "Length": "5\"",
+      "Origin": "Sialkot, Pakistan",
+      "Packaging": "Leather Pouch",
+      "MOQ": "500 pcs per SKU (mixed cartons negotiable)"
+    },
+    "images": [],
+    "featured": false,
+    "status": "published"
+  }
+]

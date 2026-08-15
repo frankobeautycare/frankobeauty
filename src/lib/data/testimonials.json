@@ -1,0 +1,30 @@
+[
+  {
+    "id": "t-1",
+    "name": "H. Brandt",
+    "company": "Solingen Beauty Imports",
+    "country": "Germany",
+    "quote": "Consistent quality across every container. Franko has been our nail-instrument supplier for three years running."
+  },
+  {
+    "id": "t-2",
+    "name": "R. Alvarez",
+    "company": "Iberia Salon Supply",
+    "country": "Spain",
+    "quote": "Their OEM team turned our packaging concept into production samples in under two weeks."
+  },
+  {
+    "id": "t-3",
+    "name": "J. Whitfield",
+    "company": "Whitfield Distribution",
+    "country": "United Kingdom",
+    "quote": "Low MOQs made it possible for us to test new SKUs without overcommitting on stock."
+  },
+  {
+    "id": "t-4",
+    "name": "S. Al-Farsi",
+    "company": "Gulf Beauty Trading",
+    "country": "United Arab Emirates",
+    "quote": "Responsive, well-documented, and every shipment has arrived exactly as specified."
+  }
+]
