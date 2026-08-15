@@ -182,31 +182,106 @@ step and just use `/admin/products/new` once the site is running.
 4. Try editing a product in `/admin/products` — the change should appear in the
    actual spreadsheet within a few seconds.
 
-## Admin login setup — Google OAuth
+## Admin login setup — Google OAuth (detailed walkthrough)
 
-1. In Google Cloud Console → APIs & Services → Credentials, create an **OAuth client
-   ID** (Web application).
-2. Authorized redirect URI: `https://YOUR_DOMAIN/api/auth/callback/google` (and
-   `http://localhost:3000/api/auth/callback/google` for local dev).
-3. Set env vars: `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET`.
-4. Set `AUTH_SECRET` to a random 32+ byte string (`openssl rand -base64 32`).
-5. Set `ADMIN_EMAIL` to the one Google account allowed into `/admin` (defaults to
-   `zainnajam2424@gmail.com` if unset).
+This is a **separate credential from the service account** you already created for
+Sheets. The service account is a robot identity the *server* uses to read/write the
+spreadsheet; this OAuth client is what lets *you* sign into `/admin` with your own
+Google account. Both are required — the site won't run without both filled in.
 
-Anyone else who signs in with Google is rejected at the `signIn` callback in
-`src/auth.ts` — there is no multi-admin support by design (per spec: single admin).
+### 1 — Configure the OAuth consent screen (first time only)
 
-## Email notifications — inquiries
+If your Cloud project has never had an OAuth client before, Google makes you set
+this up first:
 
-Inquiries are always saved (Sheets or local store) regardless of email configuration.
-To also get an email when one comes in:
+1. In [Google Cloud Console](https://console.cloud.google.com/), same project as
+   before (`franko-admin`), go to **APIs & Services → OAuth consent screen**.
+2. User type: **External** (unless you're on a Google Workspace org and want
+   Internal). External is fine — this app only ever accepts the one email in
+   `ADMIN_EMAIL`, everyone else is rejected in code regardless of what Google's
+   screen allows through.
+3. Fill in app name (e.g. "Franko Beauty Admin"), your support email, and developer
+   contact email. Save and continue through scopes (none needed, skip) and test
+   users (add your own Google account here, e.g. `omerfarrukh0@gmail.com`, while the
+   app is in "Testing" mode).
+4. You can leave it in **Testing** status — it doesn't need to be published/verified
+   for a single-admin internal tool. Testing mode tokens work indefinitely for the
+   test users you list.
 
-1. Create a free account at [resend.com](https://resend.com), verify a sending
-   domain (or use their shared `onboarding@resend.dev` sender for testing).
-2. Set `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, `ADMIN_NOTIFICATION_EMAIL`.
+### 2 — Create the OAuth client ID
 
-Without `RESEND_API_KEY`, submissions are logged to the server console instead of
-emailed — nothing is lost, but you won't be notified in real time.
+1. **APIs & Services → Credentials → Create Credentials → OAuth client ID**.
+2. Application type: **Web application**.
+3. Name it anything (e.g. "Franko Beauty Admin Web").
+4. Under **Authorized redirect URIs**, add:
+   - `http://localhost:3000/api/auth/callback/google` (for local dev)
+   - `https://YOUR_PRODUCTION_DOMAIN/api/auth/callback/google` (add this once you
+     know your Vercel domain — you can come back and add it later, or add the
+     Vercel preview domain too)
+5. Click **Create**. A dialog shows your **Client ID** and **Client Secret** — copy
+   both.
+
+### 3 — Set the environment variables
+
+```bash
+AUTH_GOOGLE_ID=your_client_id.apps.googleusercontent.com
+AUTH_GOOGLE_SECRET=your_client_secret
+AUTH_SECRET=a_random_32+_byte_string
+ADMIN_EMAIL=omerfarrukh0@gmail.com
+```
+
+- `AUTH_GOOGLE_ID` / `AUTH_GOOGLE_SECRET` — from step 2.
+- `AUTH_SECRET` — a random secret Auth.js uses to sign session tokens. Generate one
+  with `openssl rand -base64 32` in a terminal, or use
+  [generate-secret.vercel.app/32](https://generate-secret.vercel.app/32). Any random
+  32+ character string works; it just needs to stay constant and stay secret.
+- `ADMIN_EMAIL` — the **only** Google account allowed into `/admin`. Whatever you set
+  here must be the exact Google account you'll sign in with (and, while the OAuth
+  consent screen is in Testing mode, that same email must be added as a test user in
+  step 1.3). Anyone signing in with a different Google account is rejected by the
+  `signIn` callback in `src/auth.ts` — there's no multi-admin support, by design.
+
+All four are **required** — without them, visiting `/admin/login` will show a
+"Sign in with Google" button that errors when clicked, because NextAuth has no
+provider credentials to talk to Google with.
+
+### 4 — Verify it works
+
+1. `npm run dev` (or redeploy on Vercel with the env vars set there too).
+2. Visit `/admin` — you should be redirected to `/admin/login`.
+3. Click **Sign in with Google**, choose the account matching `ADMIN_EMAIL`.
+4. You should land on the admin dashboard. If you see "That Google account isn't
+   authorised for this dashboard," the email you signed in with doesn't match
+   `ADMIN_EMAIL` exactly (check for typos/extra spaces).
+
+## Email notifications — inquiries (optional)
+
+This section is **not required** to launch the site. Inquiries are always saved
+(to Google Sheets, or the local demo store) the moment someone submits the form,
+regardless of whether email is configured. What this adds is a real-time email
+alert so you don't have to keep checking the Inquiries tab manually.
+
+If you skip it: submissions still work end-to-end, they just get logged to the
+server console instead of emailed, and you'd rely on checking `/admin/inquiries` or
+the spreadsheet periodically.
+
+To enable it:
+
+1. Create a free account at [resend.com](https://resend.com).
+2. For real delivery to your own inbox, verify a sending domain under **Domains**
+   (add a DNS TXT/CNAME record with your domain registrar). For quick testing
+   without a domain, skip this and use their shared test sender
+   `onboarding@resend.dev` — it works but may land in spam and has sending limits.
+3. **API Keys → Create API Key**, copy it.
+4. Set:
+   ```bash
+   RESEND_API_KEY=re_your_key_here
+   RESEND_FROM_EMAIL="Franko Beauty Website <onboarding@resend.dev>"
+   ADMIN_NOTIFICATION_EMAIL=info@frankobeauty.com
+   ```
+   `ADMIN_NOTIFICATION_EMAIL` is where the alert gets sent — set it to whichever
+   inbox your team actually checks (doesn't need to match `ADMIN_EMAIL`, which is
+   only for signing into `/admin`).
 
 ## Deployment — Vercel
 
