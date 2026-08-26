@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base target="_top">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      color-scheme: light;
+      --brand-50: #f6f1fb;
+      --brand-100: #ead9f5;
+      --brand-500: #9159c9;
+      --brand-600: #7f4cb3;
+      --brand-700: #6a3d97;
+      --brand-900: #3c2258;
+      --brand-950: #241338;
+      --ink: #171022;
+      --ink-soft: #6b6472;
+      --paper: #fbfaf9;
+      --border: #e4dfe9;
+      --gold: #b6924a;
+      --ok-bg: #eef8ee; --ok-fg: #2a6b2a;
+      --bad-bg: #fbeaea; --bad-fg: #a13a3a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      margin: 0;
+      background:
+        radial-gradient(60rem 40rem at 15% -10%, rgba(127,76,179,0.35), transparent 60%),
+        radial-gradient(50rem 35rem at 110% 10%, rgba(145,89,201,0.25), transparent 55%),
+        var(--ink);
+      min-height: 100vh;
+      color: var(--ink);
+    }
+    .wrap { max-width: 480px; margin: 0 auto; padding: 36px 18px 60px; }
+
+    .brandmark {
+      display: flex; align-items: center; gap: 10px; margin-bottom: 22px;
+    }
+    .brandmark .mark {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--brand-500), var(--brand-900));
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-family: Georgia, "Palatino Linotype", serif; font-weight: 700; font-size: 15px;
+      box-shadow: 0 6px 16px rgba(36,19,56,0.4);
+    }
+    .brandmark .name { color: #fff; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; opacity: .85; }
+
+    .card {
+      background: var(--paper);
+      border-radius: 20px;
+      padding: 28px 26px 26px;
+      box-shadow: 0 24px 60px rgba(15,7,26,0.45), 0 2px 0 rgba(255,255,255,0.5) inset;
+    }
+
+    h1 {
+      font-family: Georgia, "Palatino Linotype", serif;
+      font-size: 21px; margin: 0 0 6px; color: var(--ink); letter-spacing: -0.01em;
+    }
+    p.sub { color: var(--ink-soft); font-size: 13px; margin: 0 0 22px; line-height: 1.5; }
+
+    fieldset { border: none; margin: 0; padding: 0; }
+
+    label.field-label {
+      display: flex; align-items: center; gap: 6px;
+      font-size: 12px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase;
+      color: var(--brand-700); margin: 20px 0 8px;
+    }
+    label.field-label:first-of-type { margin-top: 0; }
+
+    select, input[type="text"] {
+      width: 100%; padding: 11px 12px; font-size: 14px; font-family: inherit;
+      border: 1.5px solid var(--border); border-radius: 10px; background: #fff; color: var(--ink);
+      appearance: none; -webkit-appearance: none;
+      transition: border-color .15s ease, box-shadow .15s ease;
+    }
+    select {
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%236b6472'><path d='M5.5 7.5l4.5 4.5 4.5-4.5' stroke='%236b6472' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>");
+      background-repeat: no-repeat; background-position: right 12px center; padding-right: 34px;
+    }
+    select:focus, input[type="text"]:focus {
+      outline: none; border-color: var(--brand-500); box-shadow: 0 0 0 3px var(--brand-100);
+    }
+    .hint { font-size: 12px; color: var(--ink-soft); margin-top: 6px; line-height: 1.4; }
+
+    #match {
+      margin-top: 10px; padding: 10px 12px; border-radius: 10px; font-size: 13px;
+      display: none; font-weight: 600;
+    }
+    #match.ok { background: var(--ok-bg); color: var(--ok-fg); display: flex; align-items: center; gap: 6px; }
+    #match.bad { background: var(--bad-bg); color: var(--bad-fg); display: flex; align-items: center; gap: 6px; }
+
+    .choice-group { display: flex; flex-direction: column; gap: 8px; }
+    .choice {
+      display: flex; align-items: center; gap: 10px;
+      border: 1.5px solid var(--border); border-radius: 10px; padding: 10px 12px;
+      cursor: pointer; transition: border-color .15s ease, background .15s ease;
+    }
+    .choice:has(input:checked) { border-color: var(--brand-500); background: var(--brand-50); }
+    .choice input { accent-color: var(--brand-600); width: 15px; height: 15px; }
+    .choice span { font-size: 13.5px; color: var(--ink); }
+
+    .file-drop {
+      margin-top: 4px;
+      border: 1.5px dashed var(--border); border-radius: 12px; padding: 18px 14px;
+      text-align: center; background: #fff; cursor: pointer;
+      transition: border-color .15s ease, background .15s ease;
+    }
+    .file-drop.has-file { border-color: var(--brand-500); background: var(--brand-50); }
+    .file-drop input { display: none; }
+    .file-drop .icon {
+      width: 34px; height: 34px; margin: 0 auto 8px; border-radius: 50%;
+      background: var(--brand-100); color: var(--brand-700);
+      display: flex; align-items: center; justify-content: center; font-size: 16px;
+    }
+    .file-drop .label { font-size: 13px; font-weight: 600; color: var(--ink); }
+    .file-drop .sub { font-size: 12px; color: var(--ink-soft); margin-top: 2px; }
+
+    button#submitBtn {
+      margin-top: 24px; width: 100%; padding: 13px; font-size: 14px; font-weight: 700;
+      font-family: inherit; letter-spacing: .01em;
+      background: linear-gradient(135deg, var(--brand-600), var(--brand-900));
+      color: #fff; border: none; border-radius: 12px; cursor: pointer;
+      box-shadow: 0 10px 24px rgba(127,76,179,0.35);
+      transition: transform .1s ease, opacity .15s ease;
+    }
+    button#submitBtn:disabled { background: #d9d2e3; box-shadow: none; cursor: not-allowed; color: #a9a1b3; }
+    button#submitBtn:not(:disabled):active { transform: translateY(1px); }
+
+    #status {
+      margin-top: 16px; padding: 12px 14px; border-radius: 10px; font-size: 13px;
+      white-space: pre-wrap; line-height: 1.5; display: none;
+    }
+    #status.ok { background: var(--ok-bg); color: var(--ok-fg); display: block; }
+    #status.bad { background: var(--bad-bg); color: var(--bad-fg); display: block; }
+
+    .footnote {
+      text-align: center; font-size: 11.5px; color: rgba(255,255,255,0.55);
+      margin-top: 18px; letter-spacing: .02em;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brandmark">
+      <div class="mark">FB</div>
+      <div class="name">Franko Beauty — Content Tools</div>
+    </div>
+
+    <div class="card">
+      <h1>Image Upload</h1>
+      <p class="sub">Uploads a photo into the right Drive folder and writes its URL into the spreadsheet automatically — no copy-pasting links.</p>
+
+      <label class="field-label" for="targetType">What are you adding an image to?</label>
+      <select id="targetType">
+        <option value="product">Product</option>
+        <option value="certificate">Certificate</option>
+        <option value="event">Event</option>
+        <option value="sitemedia">Site Media (homepage / manufacturing page)</option>
+      </select>
+
+      <div id="identifierBlock">
+        <label class="field-label" for="identifier" id="identifierLabel">Product SKU or slug</label>
+        <input type="text" id="identifier" placeholder="e.g. FB-1042 or razor-edge-shears-6in" autocomplete="off">
+        <div class="hint" id="identifierHint">This must match the Code, Slug, or ID column in the sheet exactly.</div>
+        <div id="match"></div>
+      </div>
+
+      <div id="siteMediaBlock" style="display:none;">
+        <label class="field-label" for="slot">Which slot?</label>
+        <select id="slot"></select>
+        <div class="hint">The 17 fixed image spots used on the homepage hero and manufacturing page.</div>
+      </div>
+
+      <div id="replaceBlock">
+        <label class="field-label">Image handling</label>
+        <div class="choice-group">
+          <label class="choice"><input type="radio" name="mode" id="modeMain" value="main" checked> <span>Replace main image</span></label>
+          <label class="choice"><input type="radio" name="mode" id="modeGallery" value="gallery"> <span>Add to gallery (keep existing)</span></label>
+        </div>
+      </div>
+
+      <label class="field-label" for="file">Image file</label>
+      <label class="file-drop" id="fileDrop" for="file">
+        <div class="icon">&#8593;</div>
+        <div class="label" id="fileLabel">Choose an image</div>
+        <div class="sub">JPG or PNG, click to browse</div>
+        <input type="file" id="file" accept="image/*">
+      </label>
+
+      <button id="submitBtn" disabled>Select an image to continue</button>
+      <div id="status"></div>
+    </div>
+
+    <div class="footnote">Franko Beauty Care &middot; internal tool</div>
+  </div>
+
+  <script>
+    // Kept in sync with SITE_MEDIA_SLOTS in Code.gs. Hardcoded here (rather
+    // than fetched via google.script.run on load) so the dropdown always
+    // populates instantly instead of depending on a server round-trip.
+    var SITE_MEDIA_SLOTS = [
+      { id: "hero-1", label: "Hero — large image" },
+      { id: "hero-2", label: "Hero — top right" },
+      { id: "hero-3", label: "Hero — middle right" },
+      { id: "hero-4", label: "Hero — bottom left" },
+      { id: "hero-5", label: "Hero — bottom right" },
+      { id: "home-manufacturing-1", label: "Homepage manufacturing teaser — image 1" },
+      { id: "home-manufacturing-2", label: "Homepage manufacturing teaser — image 2" },
+      { id: "manufacturing-facility-1", label: "Manufacturing page — Our Facility — image 1" },
+      { id: "manufacturing-facility-2", label: "Manufacturing page — Our Facility — image 2" },
+      { id: "manufacturing-process-1", label: "Manufacturing page — Production Process — image 1" },
+      { id: "manufacturing-process-2", label: "Manufacturing page — Production Process — image 2" },
+      { id: "manufacturing-quality-1", label: "Manufacturing page — Quality Control — image 1" },
+      { id: "manufacturing-quality-2", label: "Manufacturing page — Quality Control — image 2" },
+      { id: "manufacturing-packaging-1", label: "Manufacturing page — Packaging — image 1" },
+      { id: "manufacturing-packaging-2", label: "Manufacturing page — Packaging — image 2" },
+      { id: "manufacturing-export-1", label: "Manufacturing page — Export Process — image 1" },
+      { id: "manufacturing-export-2", label: "Manufacturing page — Export Process — image 2" },
+    ];
+
+    var targetType = document.getElementById('targetType');
+    var identifierBlock = document.getElementById('identifierBlock');
+    var identifierLabel = document.getElementById('identifierLabel');
+    var identifierHint = document.getElementById('identifierHint');
+    var identifier = document.getElementById('identifier');
+    var matchBox = document.getElementById('match');
+    var siteMediaBlock = document.getElementById('siteMediaBlock');
+    var slotSelect = document.getElementById('slot');
+    var replaceBlock = document.getElementById('replaceBlock');
+    var fileInput = document.getElementById('file');
+    var fileDrop = document.getElementById('fileDrop');
+    var fileLabel = document.getElementById('fileLabel');
+    var submitBtn = document.getElementById('submitBtn');
+    var statusBox = document.getElementById('status');
+
+    // Populate the Site Media dropdown immediately, no server round-trip.
+    slotSelect.innerHTML = SITE_MEDIA_SLOTS.map(function (s) {
+      return '<option value="' + s.id + '">' + s.label + '</option>';
+    }).join('');
+
+    var LABELS = {
+      product: ['Product SKU or slug', 'e.g. FB-1042 or razor-edge-shears-6in', 'This must match the Code or Slug column in the Products sheet exactly.'],
+      certificate: ['Certificate ID', 'e.g. CERT-01', 'This must match the ID column in the Certificates sheet exactly.'],
+      event: ['Event ID', 'e.g. EVT-01', 'This must match the ID column in the Events sheet exactly.'],
+    };
+
+    function refreshMode() {
+      var type = targetType.value;
+      matchBox.style.display = 'none';
+      matchBox.className = '';
+      identifier.value = '';
+
+      if (type === 'sitemedia') {
+        identifierBlock.style.display = 'none';
+        siteMediaBlock.style.display = 'block';
+        replaceBlock.style.display = 'none';
+      } else {
+        identifierBlock.style.display = 'block';
+        siteMediaBlock.style.display = 'none';
+        replaceBlock.style.display = type === 'certificate' ? 'none' : 'block';
+        var meta = LABELS[type];
+        identifierLabel.textContent = meta[0];
+        identifier.placeholder = meta[1];
+        identifierHint.textContent = meta[2];
+      }
+      updateSubmitState();
+    }
+
+    targetType.addEventListener('change', refreshMode);
+
+    var lookupTimer = null;
+    identifier.addEventListener('input', function () {
+      clearTimeout(lookupTimer);
+      matchBox.style.display = 'none';
+      var value = identifier.value.trim();
+      if (!value) { updateSubmitState(); return; }
+      lookupTimer = setTimeout(function () {
+        google.script.run
+          .withSuccessHandler(function (result) {
+            if (result.found) {
+              matchBox.className = 'ok';
+              matchBox.innerHTML = '&#10003; Matched: ' + (result.name || result.title);
+            } else {
+              matchBox.className = 'bad';
+              matchBox.innerHTML = '&#10007; No match found for that identifier.';
+            }
+            matchBox.style.display = 'flex';
+            updateSubmitState();
+          })
+          .withFailureHandler(function (err) {
+            matchBox.className = 'bad';
+            matchBox.innerHTML = '&#10007; Lookup failed: ' + (err && err.message ? err.message : err);
+            matchBox.style.display = 'flex';
+            updateSubmitState();
+          })
+          .lookupTarget(targetType.value, value);
+      }, 400);
+    });
+
+    fileInput.addEventListener('change', function () {
+      if (fileInput.files && fileInput.files.length > 0) {
+        fileDrop.classList.add('has-file');
+        fileLabel.textContent = fileInput.files[0].name;
+      } else {
+        fileDrop.classList.remove('has-file');
+        fileLabel.textContent = 'Choose an image';
+      }
+      updateSubmitState();
+    });
+
+    function updateSubmitState() {
+      var hasFile = fileInput.files && fileInput.files.length > 0;
+      var type = targetType.value;
+      var ready = type === 'sitemedia' ? hasFile : (hasFile && identifier.value.trim().length > 0);
+      submitBtn.disabled = !ready;
+      submitBtn.textContent = ready ? 'Upload image' : 'Select an image to continue';
+    }
+
+    submitBtn.addEventListener('click', function () {
+      var file = fileInput.files[0];
+      if (!file) return;
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Uploading…';
+      statusBox.className = '';
+      statusBox.style.display = 'none';
+      statusBox.textContent = '';
+
+      var reader = new FileReader();
+      reader.onload = function () {
+        var type = targetType.value;
+        var params = {
+          targetType: type,
+          identifier: type === 'sitemedia' ? slotSelect.value : identifier.value.trim(),
+          setAsMain: document.getElementById('modeMain').checked,
+          base64Data: reader.result,
+          fileName: file.name,
+          mimeType: file.type,
+        };
+
+        google.script.run
+          .withSuccessHandler(function (result) {
+            if (result.ok) {
+              statusBox.className = 'ok';
+              statusBox.textContent = 'Done — image saved for "' + result.matched + '".\n' + result.url;
+              fileInput.value = '';
+              fileDrop.classList.remove('has-file');
+              fileLabel.textContent = 'Choose an image';
+            } else {
+              statusBox.className = 'bad';
+              statusBox.textContent = 'Failed: ' + result.error;
+            }
+            statusBox.style.display = 'block';
+            updateSubmitState();
+          })
+          .withFailureHandler(function (err) {
+            statusBox.className = 'bad';
+            statusBox.textContent = 'Failed: ' + (err && err.message ? err.message : err);
+            statusBox.style.display = 'block';
+            updateSubmitState();
+          })
+          .uploadImage(params);
+      };
+      reader.readAsDataURL(file);
+    });
+
+    refreshMode();
+  </script>
+</body>
+</html>

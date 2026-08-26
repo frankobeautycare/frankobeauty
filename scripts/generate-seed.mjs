@@ -1,7 +1,9 @@
 // Generates seed data for the Franko Beauty platform from the real category
 // structure and product-code scheme observed on the live frankobeauty.com
-// catalogue (scraped 15 Aug 2026). Product photography is not included --
-// placeholders are used until real images are uploaded via the admin panel.
+// product catalogue (scraped 15 Aug 2026). Product photography is not
+// included -- placeholders are used until real image URLs are pasted into
+// the MainImage / GalleryImages columns of the Products sheet (there is no
+// admin panel; Google Sheets is the only place content is edited).
 import { writeFileSync, mkdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
@@ -84,16 +86,38 @@ for (const cat of categories) {
   }
 }
 
-const catalogues = [
-  { id: "c-1", title: "Franko Beauty Full Line Catalogue", year: 2026, pdfUrl: "", coverImage: "", status: "published" },
-  { id: "c-2", title: "Franko Beauty OEM & Private Label Guide", year: 2026, pdfUrl: "", coverImage: "", status: "published" },
+const certificates = [
+  { id: "cert-1", name: "ISO 9001:2015 — Quality Management", thumbnail: "", pdfUrl: "", description: "Certified quality management system covering design, manufacturing and inspection of beauty and personal-care instruments.", sortOrder: 1, status: "published" },
+  { id: "cert-2", name: "Sedex / SMETA — Ethical Trade Audit", thumbnail: "", pdfUrl: "", description: "Independently audited for labour standards, health & safety, and business ethics across our manufacturing facility.", sortOrder: 2, status: "published" },
+  { id: "cert-3", name: "REACH Compliance", thumbnail: "", pdfUrl: "", description: "Materials and finishes compliant with EU REACH regulations for chemical safety in exported goods.", sortOrder: 3, status: "published" },
+  { id: "cert-4", name: "Certificate of Free Sale", thumbnail: "", pdfUrl: "", description: "Official confirmation that our beauty instruments are freely sold and manufactured in compliance with domestic regulation, issued for import registration purposes.", sortOrder: 4, status: "published" },
 ];
 
-const testimonials = [
-  { id: "t-1", name: "H. Brandt", company: "Solingen Beauty Imports", country: "Germany", quote: "Consistent quality across every container. Franko has been our nail-instrument supplier for three years running." },
-  { id: "t-2", name: "R. Alvarez", company: "Iberia Salon Supply", country: "Spain", quote: "Their OEM team turned our packaging concept into production samples in under two weeks." },
-  { id: "t-3", name: "J. Whitfield", company: "Whitfield Distribution", country: "United Kingdom", quote: "Low MOQs made it possible for us to test new SKUs without overcommitting on stock." },
-  { id: "t-4", name: "S. Al-Farsi", company: "Gulf Beauty Trading", country: "United Arab Emirates", quote: "Responsive, well-documented, and every shipment has arrived exactly as specified." },
+const events = [
+  { id: "evt-1", title: "Cosmoprof Worldwide Bologna 2027", type: "Upcoming", description: "Franko Beauty will exhibit our full OEM and private-label beauty instrument range, including new manicure and pedicure lines developed for 2027.", startDate: "2027-03-18", endDate: "2027-03-21", location: "Bologna, Italy", images: [], status: "published" },
+  { id: "evt-2", title: "Beautyworld Middle East 2026", type: "Past", description: "Franko Beauty met distributors and private-label buyers from across the GCC, showcasing our export-ready manicure, pedicure and grooming instrument range.", startDate: "2026-05-12", endDate: "2026-05-14", location: "Dubai, United Arab Emirates", images: [], status: "published" },
+  { id: "evt-3", title: "Cosmoprof North America 2025", type: "Past", description: "Our team presented new private-label packaging options to distributors and beauty brands across the United States and Canada.", startDate: "2025-07-29", endDate: "2025-07-31", location: "Las Vegas, USA", images: [], status: "published" },
+];
+
+const pages = [
+  {
+    slug: "about-company-profile",
+    title: "Company Profile",
+    content: "Franko Beauty Care has manufactured precision beauty and personal-care instruments since 1971, growing from a single workshop into a full-line exporter trusted by distributors, wholesalers and private-label brands worldwide.\n\nOur facility handles forging, grinding, polishing, hardening and assembly under one roof, giving us complete control over quality and lead times on every order — from standard catalogue items to fully custom OEM programmes.\n\nToday we manufacture and export a 200+ SKU range across manicure, pedicure, eyebrow, and general beauty-care instrument categories, with regular container shipments to partners across Europe, the Middle East, the Americas and Asia.",
+    pdfUrl: "",
+    metaTitle: "Company Profile — Franko Beauty",
+    metaDescription: "Franko Beauty's company profile: a beauty instrument manufacturer and exporter since 1971, serving distributors, wholesalers and private-label brands worldwide.",
+    status: "published",
+  },
+  {
+    slug: "about-csr",
+    title: "Corporate Social Responsibility",
+    content: "Franko Beauty is committed to responsible manufacturing: fair labour practices, safe working conditions, and environmentally conscious production across our facility.\n\nWe are independently audited against internationally recognised ethical trade standards, and continually invest in workplace safety training, waste reduction and responsible sourcing of raw materials.\n\nWe view every partnership with a distributor or private-label brand as a long-term relationship built on transparency — from how our instruments are made to how our people are treated.",
+    pdfUrl: "",
+    metaTitle: "Corporate Social Responsibility — Franko Beauty",
+    metaDescription: "Franko Beauty's approach to corporate social responsibility — ethical manufacturing, fair labour practices and responsible sourcing.",
+    status: "published",
+  },
 ];
 
 const company = {
@@ -102,10 +126,11 @@ const company = {
   tagline: "Premium Beauty Instruments Manufacturer Since 1971",
   founded: 1971,
   address: "4C-2C Small Industrial Estate, Sialkot 51310, Pakistan",
-  phone: "+92 52 3550117",
+  phone: "052-3550117",
+  fax: "052-3553804",
   email: "info@frankobeauty.com",
-  whatsapp: "+92 52 3550117",
-  mapEmbed: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13463.17647421672!2d74.4335371!3d32.4781981!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xc35b00a4d1973d02!2sBIGBRO%20Surgical!5e0!3m2!1sen!2s!4v1645533644216!5m2!1sen!2s",
+  whatsapp: "0300-6103341",
+  mapEmbed: "https://www.google.com/maps?q=Franko+Shehzad+Surgico,32.485605,74.5193317&z=17&output=embed",
   mission: "To deliver superior beauty and personal-care instruments with precision, innovation and affordability, ensuring exceptional quality at every stage of manufacturing while fostering a customer-focused and collaborative workplace.",
   vision: "To be a globally recognised leader in beauty instruments, setting new standards in quality and innovation for salons, distributors and private-label brands worldwide.",
   team: [
@@ -124,8 +149,9 @@ const company = {
 
 writeFileSync(path.join(outDir, "categories.json"), JSON.stringify(categories.map(({ name, slug, blurb }) => ({ name, slug, description: blurb })), null, 2));
 writeFileSync(path.join(outDir, "products.json"), JSON.stringify(products, null, 2));
-writeFileSync(path.join(outDir, "catalogues.json"), JSON.stringify(catalogues, null, 2));
-writeFileSync(path.join(outDir, "testimonials.json"), JSON.stringify(testimonials, null, 2));
+writeFileSync(path.join(outDir, "certificates.json"), JSON.stringify(certificates, null, 2));
+writeFileSync(path.join(outDir, "events.json"), JSON.stringify(events, null, 2));
+writeFileSync(path.join(outDir, "pages.json"), JSON.stringify(pages, null, 2));
 writeFileSync(path.join(outDir, "company.json"), JSON.stringify(company, null, 2));
 writeFileSync(path.join(outDir, "inquiries.json"), JSON.stringify([], null, 2));
 

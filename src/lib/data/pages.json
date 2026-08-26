@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "about-company-profile",
+    "title": "Company Profile",
+    "content": "Franko Beauty Care has manufactured precision beauty and personal-care instruments since 1971, growing from a single workshop into a full-line exporter trusted by distributors, wholesalers and private-label brands worldwide.\n\nOur facility handles forging, grinding, polishing, hardening and assembly under one roof, giving us complete control over quality and lead times on every order — from standard catalogue items to fully custom OEM programmes.\n\nToday we manufacture and export a 200+ SKU range across manicure, pedicure, eyebrow, and general beauty-care instrument categories, with regular container shipments to partners across Europe, the Middle East, the Americas and Asia.",
+    "pdfUrl": "",
+    "metaTitle": "Company Profile — Franko Beauty",
+    "metaDescription": "Franko Beauty's company profile: a beauty instrument manufacturer and exporter since 1971, serving distributors, wholesalers and private-label brands worldwide.",
+    "status": "published",
+    "navGroup": "about",
+    "navLabel": "Company Profile",
+    "navOrder": 1
+  },
+  {
+    "slug": "about-csr",
+    "title": "Corporate Social Responsibility",
+    "content": "Franko Beauty is committed to responsible manufacturing: fair labour practices, safe working conditions, and environmentally conscious production across our facility.\n\nWe are independently audited against internationally recognised ethical trade standards, and continually invest in workplace safety training, waste reduction and responsible sourcing of raw materials.\n\nWe view every partnership with a distributor or private-label brand as a long-term relationship built on transparency — from how our instruments are made to how our people are treated.",
+    "pdfUrl": "",
+    "metaTitle": "Corporate Social Responsibility — Franko Beauty",
+    "metaDescription": "Franko Beauty's approach to corporate social responsibility — ethical manufacturing, fair labour practices and responsible sourcing.",
+    "status": "published",
+    "navGroup": "about",
+    "navLabel": "CSR",
+    "navOrder": 2
+  },
+  {
+    "slug": "about-terms-and-conditions",
+    "title": "Terms and Conditions",
+    "content": "These Terms and Conditions govern the use of the Franko Beauty website and any quotations, orders or business dealings conducted with Franko Beauty Care (\"Franko Beauty\", \"we\", \"us\"). By browsing this website or submitting an inquiry, you agree to the terms set out below.\n\nAll product listings, images, specifications and pricing indications published on this website are provided for general reference only and do not constitute a binding offer. Specifications, packaging and minimum order quantities may vary by SKU and are confirmed in writing at the time of quotation.\n\nAny order is only considered accepted once Franko Beauty issues a written order confirmation or pro forma invoice. Payment terms, lead times, shipping method and Incoterms are agreed individually per order and stated on that confirmation.\n\nAll trademarks, product names, photography and written content on this website are the property of Franko Beauty or its licensors and may not be reproduced, distributed or used for commercial purposes without prior written consent.\n\nFranko Beauty makes reasonable efforts to keep website content accurate and up to date but does not warrant that it is free of errors or omissions. Franko Beauty shall not be liable for any indirect, incidental or consequential loss arising from reliance on website content; nothing in these terms limits liability that cannot lawfully be limited.\n\nExport of goods manufactured by Franko Beauty is subject to the trade regulations of the country of origin and destination; buyers are responsible for compliance with import regulations, duties and product registration requirements in their own market.\n\nThese terms may be updated from time to time without prior notice; the version published on this page at the time of your inquiry or order applies. For questions about these terms, or to request a signed copy for your own records, please contact our export team.",
+    "pdfUrl": "",
+    "metaTitle": "Terms and Conditions — Franko Beauty",
+    "metaDescription": "Terms and conditions governing use of the Franko Beauty website and business dealings with Franko Beauty Care, a beauty instruments manufacturer and exporter.",
+    "status": "published",
+    "navGroup": "about",
+    "navLabel": "Terms and Conditions",
+    "navOrder": 3
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "evt-1",
+    "title": "Cosmoprof Worldwide Bologna 2027",
+    "type": "Upcoming",
+    "description": "Franko Beauty will exhibit our full OEM and private-label beauty instrument range, including new manicure and pedicure lines developed for 2027.",
+    "startDate": "2027-03-18",
+    "endDate": "2027-03-21",
+    "location": "Bologna, Italy",
+    "images": [],
+    "status": "published"
+  },
+  {
+    "id": "evt-2",
+    "title": "Beautyworld Middle East 2026",
+    "type": "Past",
+    "description": "Franko Beauty met distributors and private-label buyers from across the GCC, showcasing our export-ready manicure, pedicure and grooming instrument range.",
+    "startDate": "2026-05-12",
+    "endDate": "2026-05-14",
+    "location": "Dubai, United Arab Emirates",
+    "images": [],
+    "status": "published"
+  },
+  {
+    "id": "evt-3",
+    "title": "Cosmoprof North America 2025",
+    "type": "Past",
+    "description": "Our team presented new private-label packaging options to distributors and beauty brands across the United States and Canada.",
+    "startDate": "2025-07-29",
+    "endDate": "2025-07-31",
+    "location": "Las Vegas, USA",
+    "images": [],
+    "status": "published"
+  }
+]

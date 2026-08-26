@@ -1,5 +1,6 @@
-"use client";
-
+// No "use client" needed -- this is a plain <a> tag with no state, no
+// effects, no browser-only APIs. Marking it client would only add an
+// unnecessary hydration boundary for zero functional benefit.
 import { MessageCircle } from "lucide-react";
 
 export function WhatsAppButton({ phone }: { phone: string }) {

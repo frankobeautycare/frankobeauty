@@ -13,7 +13,7 @@ const STEPS = [
   { step: "06", title: "Export & Logistics", desc: "Documentation, freight forwarding and worldwide shipping coordinated for distributors and importers." },
 ];
 
-export function ManufacturingSection() {
+export function ManufacturingSection({ media = {} }: { media?: Record<string, string> }) {
   return (
     <section className="py-16 md:py-24 bg-ink relative overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-b from-brand-950/60 to-ink" />
@@ -22,8 +22,8 @@ export function ManufacturingSection() {
           <div>
             <SectionHeading eyebrow="Inside the Factory" title="From raw steel to export-ready instruments" description="Our Sialkot facility handles every stage of production in-house, giving distributors and private-label partners full traceability and consistent quality." light />
             <div className="mt-8 grid grid-cols-2 gap-3">
-              <ProductImage category="razor-edge-shears" className="rounded-2xl aspect-square ring-1 ring-white/10" />
-              <ProductImage category="callus-removers" className="rounded-2xl aspect-square ring-1 ring-white/10 mt-6" />
+              <ProductImage image={media["home-manufacturing-1"]} category="razor-edge-shears" alt="Franko Beauty manufacturing facility" className="rounded-2xl aspect-square ring-1 ring-white/10" />
+              <ProductImage image={media["home-manufacturing-2"]} category="callus-removers" alt="Franko Beauty production process" className="rounded-2xl aspect-square ring-1 ring-white/10 mt-6" />
             </div>
             <Button href="/manufacturing" variant="outline" size="md" className="mt-8">
               Explore our facility <ArrowRight className="size-4" />

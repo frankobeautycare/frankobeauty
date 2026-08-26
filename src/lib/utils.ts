@@ -1,5 +1,14 @@
 import { clsx, type ClassValue } from "clsx";
 
+// Plain clsx -- no tailwind-merge dependency. clsx only concatenates class
+// strings; it doesn't know that e.g. "bg-brand-700" and "bg-white" both set
+// background-color, so if a caller ever needs a different color than a
+// Button variant provides, the fix is a proper variant (see Button below),
+// never a className override that fights the variant's own color classes.
+// Which of two conflicting utility classes wins is decided by Tailwind's
+// internal stylesheet order, not by where the class appears in this
+// string, so overriding colors via className is unreliable by construction
+// -- that's what caused a real button to render white-on-white.
 export function cn(...inputs: ClassValue[]) {
   return clsx(inputs);
 }

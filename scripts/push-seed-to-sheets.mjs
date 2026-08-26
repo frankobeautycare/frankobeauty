@@ -1,7 +1,12 @@
-// One-off helper: pushes the generated demo Products and Catalogues into a
-// real Google Sheet, using the same service account credentials the app
-// uses at runtime. Run this AFTER you've created the sheet, shared it with
-// the service account, and set env vars (see README "Backend setup").
+// One-off helper: pushes the generated demo content into a real Google
+// Sheet, using the same service account credentials the app uses at
+// runtime. Run this AFTER you've created the sheet, shared it with the
+// service account, and set env vars (see README "Backend setup").
+//
+// This creates/fills every content tab the site reads: Products, Categories,
+// Certificates, Events, Pages, SiteMedia. Inquiries is created empty -- it
+// fills up as the site receives real inquiries. There is no admin UI; once
+// this script has run, all content is edited directly in the spreadsheet.
 //
 // Usage:
 //   node -r dotenv/config scripts/push-seed-to-sheets.mjs dotenv_config_path=.env.local
@@ -52,11 +57,18 @@ const auth = new google.auth.JWT({
 const sheets = google.sheets({ version: "v4", auth });
 
 const PRODUCTS_HEADER = ["ID", "Name", "Code", "Slug", "Category", "Description", "Specifications", "MainImage", "GalleryImages", "Featured", "Status"];
-const CATALOGUES_HEADER = ["ID", "Title", "PDFUrl", "CoverImage", "Year", "Status"];
+const CATEGORIES_HEADER = ["Name", "Slug", "Description"];
+const CERTIFICATES_HEADER = ["ID", "Name", "Thumbnail", "PDFUrl", "Description", "SortOrder", "Status"];
+const EVENTS_HEADER = ["ID", "Title", "Type", "Description", "StartDate", "EndDate", "Location", "Images", "Status"];
+const PAGES_HEADER = ["slug", "title", "content", "pdfUrl", "metaTitle", "metaDescription", "status"];
 const INQUIRIES_HEADER = ["Date", "Name", "Company", "Country", "Email", "Phone", "Product", "Message"];
+const SITE_MEDIA_HEADER = ["ID", "URL"];
 
 const products = JSON.parse(readFileSync(path.join(root, "src/lib/data/products.json"), "utf-8"));
-const catalogues = JSON.parse(readFileSync(path.join(root, "src/lib/data/catalogues.json"), "utf-8"));
+const categories = JSON.parse(readFileSync(path.join(root, "src/lib/data/categories.json"), "utf-8"));
+const certificates = JSON.parse(readFileSync(path.join(root, "src/lib/data/certificates.json"), "utf-8"));
+const events = JSON.parse(readFileSync(path.join(root, "src/lib/data/events.json"), "utf-8"));
+const pages = JSON.parse(readFileSync(path.join(root, "src/lib/data/pages.json"), "utf-8"));
 
 async function ensureTab(title, header) {
   const meta = await sheets.spreadsheets.get({ spreadsheetId: SHEET_ID });
@@ -90,8 +102,12 @@ async function main() {
   console.log(`Connecting to spreadsheet ${SHEET_ID} as ${CLIENT_EMAIL} …`);
 
   await ensureTab("Products", PRODUCTS_HEADER);
-  await ensureTab("Catalogues", CATALOGUES_HEADER);
+  await ensureTab("Categories", CATEGORIES_HEADER);
+  await ensureTab("Certificates", CERTIFICATES_HEADER);
+  await ensureTab("Events", EVENTS_HEADER);
+  await ensureTab("Pages", PAGES_HEADER);
   await ensureTab("Inquiries", INQUIRIES_HEADER);
+  await ensureTab("SiteMedia", SITE_MEDIA_HEADER);
 
   const productRows = products.map((p) => ({
     ID: p.id,
@@ -107,22 +123,61 @@ async function main() {
     Status: p.status,
   }));
 
-  const catalogueRows = catalogues.map((c) => ({
+  const categoryRows = categories.map((c) => ({
+    Name: c.name,
+    Slug: c.slug,
+    Description: c.description,
+  }));
+
+  const certificateRows = certificates.map((c) => ({
     ID: c.id,
-    Title: c.title,
+    Name: c.name,
+    Thumbnail: c.thumbnail,
     PDFUrl: c.pdfUrl,
-    CoverImage: c.coverImage,
-    Year: String(c.year),
+    Description: c.description,
+    SortOrder: String(c.sortOrder),
     Status: c.status,
+  }));
+
+  const eventRows = events.map((e) => ({
+    ID: e.id,
+    Title: e.title,
+    Type: e.type,
+    Description: e.description,
+    StartDate: e.startDate,
+    EndDate: e.endDate,
+    Location: e.location,
+    Images: (e.images ?? []).join(", "),
+    Status: e.status,
+  }));
+
+  const pageRows = pages.map((p) => ({
+    slug: p.slug,
+    title: p.title,
+    content: p.content,
+    pdfUrl: p.pdfUrl,
+    metaTitle: p.metaTitle,
+    metaDescription: p.metaDescription,
+    status: p.status,
   }));
 
   await writeRows("Products", PRODUCTS_HEADER, productRows);
   console.log(`Wrote ${productRows.length} products.`);
 
-  await writeRows("Catalogues", CATALOGUES_HEADER, catalogueRows);
-  console.log(`Wrote ${catalogueRows.length} catalogues.`);
+  await writeRows("Categories", CATEGORIES_HEADER, categoryRows);
+  console.log(`Wrote ${categoryRows.length} categories.`);
+
+  await writeRows("Certificates", CERTIFICATES_HEADER, certificateRows);
+  console.log(`Wrote ${certificateRows.length} certificates.`);
+
+  await writeRows("Events", EVENTS_HEADER, eventRows);
+  console.log(`Wrote ${eventRows.length} events.`);
+
+  await writeRows("Pages", PAGES_HEADER, pageRows);
+  console.log(`Wrote ${pageRows.length} pages.`);
 
   console.log("Done. The Inquiries tab was created (header only) and will fill up as the site receives real inquiries.");
+  console.log("There is no admin panel -- edit any of these tabs directly in Google Sheets to update the live site.");
 }
 
 main().catch((err) => {

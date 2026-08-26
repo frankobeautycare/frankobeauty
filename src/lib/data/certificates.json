@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cert-1",
+    "name": "ISO 9001:2015 — Quality Management",
+    "thumbnail": "",
+    "pdfUrl": "",
+    "description": "Certified quality management system covering design, manufacturing and inspection of beauty and personal-care instruments.",
+    "sortOrder": 1,
+    "status": "published"
+  },
+  {
+    "id": "cert-2",
+    "name": "Sedex / SMETA — Ethical Trade Audit",
+    "thumbnail": "",
+    "pdfUrl": "",
+    "description": "Independently audited for labour standards, health & safety, and business ethics across our manufacturing facility.",
+    "sortOrder": 2,
+    "status": "published"
+  },
+  {
+    "id": "cert-3",
+    "name": "REACH Compliance",
+    "thumbnail": "",
+    "pdfUrl": "",
+    "description": "Materials and finishes compliant with EU REACH regulations for chemical safety in exported goods.",
+    "sortOrder": 3,
+    "status": "published"
+  },
+  {
+    "id": "cert-4",
+    "name": "Certificate of Free Sale",
+    "thumbnail": "",
+    "pdfUrl": "",
+    "description": "Official confirmation that our beauty instruments are freely sold and manufactured in compliance with domestic regulation, issued for import registration purposes.",
+    "sortOrder": 4,
+    "status": "published"
+  }
+]

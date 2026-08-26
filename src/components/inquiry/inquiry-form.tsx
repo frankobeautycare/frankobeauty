@@ -8,11 +8,14 @@ import { COUNTRIES } from "@/lib/utils";
 
 type Status = "idle" | "loading" | "success" | "error";
 
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
 export function InquiryForm() {
   const searchParams = useSearchParams();
   const presetProduct = searchParams.get("product") ?? "";
   const [status, setStatus] = useState<Status>("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
+  const [errorMessage, setErrorMessage] = useState("");
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -21,7 +24,9 @@ export function InquiryForm() {
 
     const nextErrors: Record<string, string> = {};
     if (!String(data.name || "").trim()) nextErrors.name = "Required";
-    if (!String(data.email || "").trim()) nextErrors.email = "Required";
+    const email = String(data.email || "").trim();
+    if (!email) nextErrors.email = "Required";
+    else if (!EMAIL_PATTERN.test(email)) nextErrors.email = "Enter a valid email address";
     if (!String(data.country || "").trim()) nextErrors.country = "Required";
     if (!String(data.message || "").trim()) nextErrors.message = "Required";
     if (Object.keys(nextErrors).length > 0) {
@@ -29,6 +34,7 @@ export function InquiryForm() {
       return;
     }
     setErrors({});
+    setErrorMessage("");
     setStatus("loading");
 
     try {
@@ -37,10 +43,31 @@ export function InquiryForm() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data),
       });
-      if (!res.ok) throw new Error("Request failed");
+      if (!res.ok) {
+        // Surface server-side validation issues (e.g. an edge case the
+        // client check missed) instead of a generic failure message, so a
+        // fixable mistake doesn't look like a broken form.
+        if (res.status === 422) {
+          const body = await res.json().catch(() => null);
+          const fieldErrors = body?.issues?.fieldErrors as Record<string, string[]> | undefined;
+          if (fieldErrors) {
+            const flattened: Record<string, string> = {};
+            for (const [key, messages] of Object.entries(fieldErrors)) {
+              if (messages?.[0]) flattened[key] = messages[0];
+            }
+            if (Object.keys(flattened).length > 0) {
+              setErrors(flattened);
+              setStatus("idle");
+              return;
+            }
+          }
+        }
+        throw new Error("Request failed");
+      }
       setStatus("success");
       form.reset();
     } catch {
+      setErrorMessage("Something went wrong. Please try again or email us directly.");
       setStatus("error");
     }
   }
@@ -64,6 +91,14 @@ export function InquiryForm() {
         </div>
       )}
       <input type="hidden" name="product" value={presetProduct} />
+
+      {/* Honeypot: real users never see or fill this in (off-screen + hidden
+          from assistive tech), so any submission with it filled in is
+          almost certainly a bot -- the API route rejects it silently. */}
+      <div className="absolute -left-[9999px] top-auto size-px overflow-hidden" aria-hidden="true">
+        <label htmlFor="website">Website</label>
+        <input type="text" id="website" name="website" tabIndex={-1} autoComplete="off" />
+      </div>
 
       <div className="grid sm:grid-cols-2 gap-5">
         <Field label="Full Name" name="name" required error={errors.name} />
@@ -105,7 +140,7 @@ export function InquiryForm() {
 
       {status === "error" && (
         <p className="flex items-center gap-2 text-sm text-red-600">
-          <AlertCircle className="size-4" /> Something went wrong. Please try again or email us directly.
+          <AlertCircle className="size-4" /> {errorMessage}
         </p>
       )}
 

@@ -1,17 +1,43 @@
 "use client";
 
-import { useState, useTransition } from "react";
+import { useEffect, useRef, useState, useTransition } from "react";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
-import { Search, X } from "lucide-react";
-import type { Category } from "@/lib/types";
+import { Search, X, ChevronLeft, ChevronRight } from "lucide-react";
+import type { CategoryWithCount } from "@/lib/queries";
 
-export function ProductFilters({ categories, total }: { categories: Category[]; total: number }) {
+export function ProductFilters({ categories, total }: { categories: CategoryWithCount[]; total: number }) {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const [isPending, startTransition] = useTransition();
   const [query, setQuery] = useState(searchParams.get("q") ?? "");
   const activeCategory = searchParams.get("category") ?? "all";
+
+  const scrollerRef = useRef<HTMLDivElement>(null);
+  const [canScrollLeft, setCanScrollLeft] = useState(false);
+  const [canScrollRight, setCanScrollRight] = useState(false);
+
+  function updateScrollState() {
+    const el = scrollerRef.current;
+    if (!el) return;
+    setCanScrollLeft(el.scrollLeft > 4);
+    setCanScrollRight(el.scrollLeft + el.clientWidth < el.scrollWidth - 4);
+  }
+
+  useEffect(() => {
+    updateScrollState();
+    const el = scrollerRef.current;
+    if (!el) return;
+    const onResize = () => updateScrollState();
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, [categories]);
+
+  function scrollByAmount(direction: 1 | -1) {
+    const el = scrollerRef.current;
+    if (!el) return;
+    el.scrollBy({ left: direction * Math.round(el.clientWidth * 0.7), behavior: "smooth" });
+  }
 
   function updateParams(next: Record<string, string | null>) {
     const params = new URLSearchParams(searchParams.toString());
@@ -58,26 +84,60 @@ export function ProductFilters({ categories, total }: { categories: Category[]; 
         </p>
       </div>
 
-      <div className="flex gap-2 overflow-x-auto pb-1 -mx-1 px-1 [scrollbar-width:none]">
-        <button
-          onClick={() => updateParams({ category: null })}
-          className={`shrink-0 rounded-full px-4 py-1.5 text-sm font-medium transition-colors border ${
-            activeCategory === "all" ? "bg-brand-700 text-white border-brand-700" : "bg-white text-ink-soft border-line hover:border-brand-300"
-          }`}
+      <div className="relative">
+        {canScrollLeft && (
+          <>
+            <div className="pointer-events-none absolute left-0 top-0 bottom-1 w-10 bg-gradient-to-r from-paper to-transparent z-10" />
+            <button
+              type="button"
+              aria-label="Scroll categories left"
+              onClick={() => scrollByAmount(-1)}
+              className="absolute left-0 top-0 bottom-1 z-20 flex items-center justify-center w-8 rounded-full bg-white border border-line shadow-sm text-ink hover:border-brand-300"
+            >
+              <ChevronLeft className="size-4" />
+            </button>
+          </>
+        )}
+
+        <div
+          ref={scrollerRef}
+          onScroll={updateScrollState}
+          className="flex gap-2 overflow-x-auto pb-1 -mx-1 px-1 [scrollbar-width:none] scroll-smooth"
         >
-          All Categories
-        </button>
-        {categories.map((cat) => (
           <button
-            key={cat.slug}
-            onClick={() => updateParams({ category: cat.slug })}
+            onClick={() => updateParams({ category: null })}
             className={`shrink-0 rounded-full px-4 py-1.5 text-sm font-medium transition-colors border ${
-              activeCategory === cat.slug ? "bg-brand-700 text-white border-brand-700" : "bg-white text-ink-soft border-line hover:border-brand-300"
+              activeCategory === "all" ? "bg-brand-700 text-white border-brand-700" : "bg-white text-ink-soft border-line hover:border-brand-300"
             }`}
           >
-            {cat.name}
+            All Categories
           </button>
-        ))}
+          {categories.map((cat) => (
+            <button
+              key={cat.slug}
+              onClick={() => updateParams({ category: cat.slug })}
+              className={`shrink-0 rounded-full px-4 py-1.5 text-sm font-medium transition-colors border ${
+                activeCategory === cat.slug ? "bg-brand-700 text-white border-brand-700" : "bg-white text-ink-soft border-line hover:border-brand-300"
+              }`}
+            >
+              {cat.name}
+            </button>
+          ))}
+        </div>
+
+        {canScrollRight && (
+          <>
+            <div className="pointer-events-none absolute right-0 top-0 bottom-1 w-10 bg-gradient-to-l from-paper to-transparent z-10" />
+            <button
+              type="button"
+              aria-label="Scroll categories right"
+              onClick={() => scrollByAmount(1)}
+              className="absolute right-0 top-0 bottom-1 z-20 flex items-center justify-center w-8 rounded-full bg-white border border-line shadow-sm text-ink hover:border-brand-300"
+            >
+              <ChevronRight className="size-4" />
+            </button>
+          </>
+        )}
       </div>
     </div>
   );

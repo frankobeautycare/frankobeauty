@@ -1,16 +1,17 @@
 // Local JSON-backed repository. Used automatically when GOOGLE_SHEETS_ID is
-// not configured, so the site and admin are fully functional out of the box
-// for development and preview. In production, configure Google Sheets
-// (see README) -- most serverless hosts (Vercel included) have a read-only
-// filesystem, so writes made in JSON mode will not persist across deploys.
+// not configured, so the site is fully functional out of the box for local
+// development and preview. In production, configure Google Sheets (see
+// README) -- Google Sheets is the single source of truth for content; there
+// is no admin UI, so all editing happens directly in the spreadsheet.
 import { promises as fs } from "node:fs";
 import path from "node:path";
-import type { Product, Category, Catalogue, Testimonial, Company, Inquiry, InquiryInput } from "./types";
+import type { Product, Category, Certificate, Event, PageContent, Company, Inquiry, InquiryInput } from "./types";
 
 import categoriesSeed from "./data/categories.json";
 import productsSeed from "./data/products.json";
-import cataloguesSeed from "./data/catalogues.json";
-import testimonialsSeed from "./data/testimonials.json";
+import certificatesSeed from "./data/certificates.json";
+import eventsSeed from "./data/events.json";
+import pagesSeed from "./data/pages.json";
 import companySeed from "./data/company.json";
 
 const DATA_DIR = path.join(process.cwd(), ".data");
@@ -29,7 +30,7 @@ async function writeOverlay<T>(file: string, data: T): Promise<void> {
     await fs.mkdir(DATA_DIR, { recursive: true });
     await fs.writeFile(path.join(DATA_DIR, file), JSON.stringify(data, null, 2), "utf-8");
   } catch (err) {
-    console.warn(`[repo-json] Could not persist ${file} (read-only filesystem?). Configure Google Sheets for production writes.`, err);
+    console.warn(`[repo-json] Could not persist ${file} (read-only filesystem?). Configure Google Sheets for production.`, err);
   }
 }
 
@@ -41,12 +42,21 @@ async function getCategories(): Promise<Category[]> {
   return readOverlay<Category[]>("categories.json", categoriesSeed as Category[]);
 }
 
-async function getCatalogues(): Promise<Catalogue[]> {
-  return readOverlay<Catalogue[]>("catalogues.json", cataloguesSeed as Catalogue[]);
+async function getCertificates(): Promise<Certificate[]> {
+  return readOverlay<Certificate[]>("certificates.json", certificatesSeed as Certificate[]);
 }
 
-async function getTestimonials(): Promise<Testimonial[]> {
-  return testimonialsSeed as Testimonial[];
+async function getEvents(): Promise<Event[]> {
+  return readOverlay<Event[]>("events.json", eventsSeed as Event[]);
+}
+
+async function getPages(): Promise<PageContent[]> {
+  return readOverlay<PageContent[]>("pages.json", pagesSeed as PageContent[]);
+}
+
+async function getPage(slug: string): Promise<PageContent | undefined> {
+  const pages = await getPages();
+  return pages.find((p) => p.slug === slug);
 }
 
 async function getCompany(): Promise<Company> {
@@ -74,42 +84,19 @@ async function createInquiry(input: InquiryInput): Promise<Inquiry> {
   return inquiry;
 }
 
-async function saveProduct(product: Product): Promise<void> {
-  const products = await getProducts();
-  const idx = products.findIndex((p) => p.id === product.id);
-  if (idx === -1) products.unshift(product);
-  else products[idx] = product;
-  await writeOverlay("products.json", products);
-}
-
-async function deleteProduct(id: string): Promise<void> {
-  const products = await getProducts();
-  await writeOverlay("products.json", products.filter((p) => p.id !== id));
-}
-
-async function saveCatalogue(catalogue: Catalogue): Promise<void> {
-  const catalogues = await getCatalogues();
-  const idx = catalogues.findIndex((c) => c.id === catalogue.id);
-  if (idx === -1) catalogues.unshift(catalogue);
-  else catalogues[idx] = catalogue;
-  await writeOverlay("catalogues.json", catalogues);
-}
-
-async function deleteCatalogue(id: string): Promise<void> {
-  const catalogues = await getCatalogues();
-  await writeOverlay("catalogues.json", catalogues.filter((c) => c.id !== id));
+async function getSiteMedia(): Promise<Record<string, string>> {
+  return readOverlay<Record<string, string>>("site-media.json", {});
 }
 
 export const jsonRepo = {
   getProducts,
   getCategories,
-  getCatalogues,
-  getTestimonials,
+  getCertificates,
+  getEvents,
+  getPages,
+  getPage,
   getCompany,
   getInquiries,
   createInquiry,
-  saveProduct,
-  deleteProduct,
-  saveCatalogue,
-  deleteCatalogue,
+  getSiteMedia,
 };

@@ -1,0 +1,72 @@
+PROMPT FOR GEMINI IN GOOGLE SHEETS
+===================================
+How to use: Open your spreadsheet -> Tools > Gemini (or the Gemini icon in
+the toolbar) -> paste everything below the line into the prompt box and run
+it. If Gemini creates things slightly differently than described, just ask
+it to "match the exact tab names, column headers, and column order below"
+and point out the difference -- the structure has to match exactly because
+a website reads this spreadsheet automatically by tab name and header text.
+
+---------------------------------------------------------------------------
+
+Set up this spreadsheet as a content database with exactly 7 tabs. Use
+these exact tab names (case-sensitive) and exact header rows (one header
+per column, in this exact order, in row 1 of each tab). Bold and freeze
+row 1 on every tab. Do not add, remove, rename, or reorder any columns.
+
+TAB 1 — "Products"
+Headers: ID | Name | Code | Slug | Category | Description | Specifications | MainImage | GalleryImages | Featured | Status
+- Add a dropdown data validation on the Featured column: TRUE or FALSE.
+- Add a dropdown data validation on the Status column: published or draft.
+- Leave the sheet otherwise empty (no sample rows) — a script will populate it separately.
+
+TAB 2 — "Categories"
+Headers: Name | Slug | Description
+Populate it with these 19 rows exactly (Name, Slug, Description):
+1. Heavy Duty Toenail Cutters | heavy-duty-toenail-cutters | Heavy-gauge jaw cutters engineered for thick, ingrown or hardened toenails, built for podiatry and professional pedicure use.
+2. Nail Nippers | nail-nippers | Precision spring-action nippers for fast, clean, everyday nail trimming.
+3. Arrow Point Nail Cutters | arrow-point-nail-cutters | Fine arrow-tip jaws for detailed corner and edge work on nails and cuticles.
+4. Cuticle Nippers | cuticle-nippers | Single- and double-spring cuticle nippers ground to a hairline edge for clean, snag-free cuticle work.
+5. Razor Edge Shears | razor-edge-shears | Barber and salon shears with a razor-honed cutting edge for precision hair cutting.
+6. Hair Thinning Shears | hair-thinning-shears | Texturizing shears with fine-tooth blades for controlled thinning and blending.
+7. Cuticle Scissors | cuticle-scissors | Curved and straight-blade cuticle scissors finished to a fine point for detail trimming.
+8. Embroidery Scissors | embroidery-scissors | Compact, sharply pointed scissors for embroidery, craft and fine detail cutting.
+9. Cuticle Pushers | cuticle-pushers | Double-ended pushers and spoon-tip tools for gentle, effective cuticle care.
+10. Eyebrow Tweezers | eyebrow-tweezers | Slant, point and flat-tip tweezers with precision-aligned tips for accurate hair removal.
+11. Plastic Handle Scissors | plastic-handle-scissors | Ergonomic plastic-handled scissors combining stainless blades with comfortable grip.
+12. Nail & Foot Files | nail-foot-files | Metal and ceramic files in multiple grits for nail shaping and foot care.
+13. Callus Removers | callus-removers | Blade and rasp-style callus removers for professional pedicure treatments.
+14. Acrylic Tip Cutters | acrylic-tip-cutters | Wide-jaw cutters purpose-built for acrylic and gel nail tip trimming.
+15. Tailor Scissors | tailor-scissors | Long-blade tailoring shears for fabric and heavy-duty cutting tasks.
+16. Manual Razors | manual-razors | Traditional shavette-style razors with replaceable blades for barbering.
+17. Utility | utility | General-purpose beauty and grooming utility tools for salon and travel kits.
+18. Beauty Kits | beauty-kits | Curated multi-piece manicure and grooming sets in branded cases, ready for private label.
+19. Remover & Cleaners | remover-cleaners | Cleaning and maintenance tools that keep beauty instruments sanitised and rust-free.
+
+TAB 3 — "Certificates"
+Headers: ID | Name | Thumbnail | PDFUrl | Description | SortOrder | Status
+- Leave empty except the header row.
+- Add a dropdown data validation on Status: published or draft.
+
+TAB 4 — "Events"
+Headers: ID | Title | Type | Description | StartDate | EndDate | Location | Images | Status
+- Add a dropdown data validation on Type: Upcoming or Past.
+- Add a dropdown data validation on Status: published or draft.
+- Format StartDate and EndDate columns as plain dates (YYYY-MM-DD).
+
+TAB 5 — "Pages"
+Headers (lowercase, exactly as written): slug | title | content | pdfUrl | metaTitle | metaDescription | status
+- Add a dropdown data validation on status: published or draft.
+- Leave empty except the header row.
+
+TAB 6 — "Inquiries"
+Headers: Date | Name | Company | Country | Email | Phone | Product | Message
+- Leave completely empty (no sample rows) — this tab is filled automatically by the website's contact form.
+
+TAB 7 — "SiteMedia"
+Headers: ID | URL
+- Leave empty except the header row.
+
+Formatting for all tabs: freeze row 1, bold row 1, auto-resize all columns
+to fit content, and use a light gray background on row 1 to visually
+separate headers from data.
